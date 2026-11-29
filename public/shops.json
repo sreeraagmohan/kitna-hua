@@ -5642,6 +5642,83 @@
      "group": "home"
     }
    ]
+  },
+  {
+   "no": 66,
+   "date": "2026-11-29",
+   "store": "DMart Ready",
+   "location": "Mumbai (Andheri)",
+   "pricesAt": "2026-11-29T03:03:45.857Z",
+   "total": 110400,
+   "mrpTotal": 133300,
+   "items": [
+    {
+     "productId": "864190",
+     "name": "Fresh Apple Red Delicious (Seb)",
+     "brand": "",
+     "size": "4 N",
+     "price": 20700,
+     "mrp": 23000,
+     "image": "https://cdn.dmart.in/images/products/FEB250000179xx24FEB21_4_P.jpg",
+     "category": "Fruits",
+     "group": "fresh"
+    },
+    {
+     "productId": "137038",
+     "name": "DMart Premia Moong Dal Chilti",
+     "brand": "DMart Premia",
+     "size": "1 kg",
+     "price": 14600,
+     "mrp": 18600,
+     "image": "https://cdn.dmart.in/images/products/OCT110004115xx7OCT26vvG1kg_5_P.jpg",
+     "category": "Moong Dal",
+     "group": "staples"
+    },
+    {
+     "productId": "137022",
+     "name": "DMart Premia Masoor Dal",
+     "brand": "DMart Premia",
+     "size": "1 kg",
+     "price": 10600,
+     "mrp": 13600,
+     "image": "https://cdn.dmart.in/images/products/OCT110004103xx7OCT26vvG1kg_5_P.jpg",
+     "category": "Masoor Dal",
+     "group": "staples"
+    },
+    {
+     "productId": "1881521",
+     "name": "Yoga Bar High Protein Kesar-Pista Kulfi Oats",
+     "brand": "Yoga Bar",
+     "size": "250 g",
+     "price": 10000,
+     "mrp": 20000,
+     "image": "https://cdn.dmart.in/images/products/MAR120008864xx23MAR26vvG250g_5_P.jpg",
+     "category": "Oats",
+     "group": "packaged"
+    },
+    {
+     "productId": "714706",
+     "name": "7 Up Nimbooz",
+     "brand": "7 Up",
+     "size": "345 ml",
+     "price": 1900,
+     "mrp": 2000,
+     "image": "https://cdn.dmart.in/images/products/SEP130000842xx28SEP26vvG345ml_5_P.jpg",
+     "category": "Soft Drinks",
+     "group": "drinks"
+    },
+    {
+     "productId": "715082",
+     "name": "Head & Shoulders Anti Dandruff & Anti Hairfall Shampoo",
+     "brand": "Head & Shoulders",
+     "size": "625 ml",
+     "price": 52600,
+     "mrp": 56100,
+     "image": "https://cdn.dmart.in/images/products/NOV140006982xx15NOV25vvF650ml_5_P.jpg",
+     "category": "Hair Shampoos",
+     "group": "personal"
+    }
+   ]
   }
  ]
 }
