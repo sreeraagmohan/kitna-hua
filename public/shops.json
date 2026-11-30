@@ -5719,6 +5719,94 @@
      "group": "personal"
     }
    ]
+  },
+  {
+   "no": 67,
+   "date": "2026-11-30",
+   "store": "DMart Ready",
+   "location": "Mumbai (Andheri)",
+   "pricesAt": "2026-11-30T05:08:36.274Z",
+   "total": 111350,
+   "mrpTotal": 144500,
+   "items": [
+    {
+     "productId": "1830208",
+     "name": "Fresh Avocado Small   (Approx. 150 - 180 g )",
+     "brand": "",
+     "size": "1 U",
+     "price": 9900,
+     "mrp": 12000,
+     "image": "https://cdn.dmart.in/images/products/NOV250000833xx7NOV25_5_P.jpg",
+     "category": "Fruits",
+     "group": "fresh"
+    },
+    {
+     "productId": "113020",
+     "name": "Britannia Cheese Cubes",
+     "brand": "Britannia",
+     "size": "200 g",
+     "price": 11900,
+     "mrp": 15000,
+     "image": "https://cdn.dmart.in/images/products/JUN130000391xx16JUN26vvG_5_P.jpg",
+     "category": "Cheese",
+     "group": "dairy"
+    },
+    {
+     "productId": "14125",
+     "name": "Guinea Filtered Groundnut Oil",
+     "brand": "Guinea",
+     "size": "910 g",
+     "price": 25800,
+     "mrp": 31000,
+     "image": "https://cdn.dmart.in/images/products/IGroundnutOil1LGNE3400xx230621_4_P.jpg",
+     "category": "Groundnut Oil",
+     "group": "staples"
+    },
+    {
+     "productId": "425525",
+     "name": "Wheat (Gahu) Lokwan (Lokvan)",
+     "brand": "DMart Premia",
+     "size": "10 kgs",
+     "price": 48700,
+     "mrp": 67000,
+     "image": "https://cdn.dmart.in/images/products/JUN110001150xx30JUN22_3_P.jpg",
+     "category": "Grains",
+     "group": "staples"
+    },
+    {
+     "productId": "825502",
+     "name": "Bingo Mad Angles Achaari Masti",
+     "brand": "BINGO!",
+     "size": "100 g",
+     "price": 3200,
+     "mrp": 5000,
+     "image": "https://cdn.dmart.in/images/products/SEP120004727xx30SEP26vvG106g_5_P.jpg",
+     "category": "Chips & Wafers",
+     "group": "packaged"
+    },
+    {
+     "productId": "113042",
+     "name": "Cadbury Dairy Milk Silk Chocolate Bar",
+     "brand": "Cadbury Dairy Milk Silk",
+     "size": "55 g",
+     "price": 9600,
+     "mrp": 10500,
+     "image": "https://cdn.dmart.in/images/products/DEC120000697xx27DEC25_5_P.jpg",
+     "category": "Chocolates",
+     "group": "packaged"
+    },
+    {
+     "productId": "739900",
+     "name": "Scotch Brite Stainless Steel Scrubber + Scrub Pad Combo",
+     "brand": "Scotch Brite",
+     "size": "1 Unit",
+     "price": 2250,
+     "mrp": 4000,
+     "image": "https://cdn.dmart.in/images/products/MAY150002418xx20MAY26vvG1u_5_P.jpg",
+     "category": "Sponges & Scrubs",
+     "group": "home"
+    }
+   ]
   }
  ]
 }
