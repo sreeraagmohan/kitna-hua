@@ -5807,6 +5807,94 @@
      "group": "home"
     }
    ]
+  },
+  {
+   "no": 68,
+   "date": "2026-12-01",
+   "store": "DMart Ready",
+   "location": "Mumbai (Andheri)",
+   "pricesAt": "2026-12-01T08:08:26.465Z",
+   "total": 101900,
+   "mrpTotal": 132200,
+   "items": [
+    {
+     "productId": "408565",
+     "name": "Fresh Elephant Foot Yam (Suran)",
+     "brand": "",
+     "size": "500 g",
+     "price": 5000,
+     "mrp": 6000,
+     "image": "https://cdn.dmart.in/images/products/KVEGETABLES500gm2xx230920_5_P.jpg",
+     "category": "Vegetables",
+     "group": "fresh"
+    },
+    {
+     "productId": "113005",
+     "name": "Amul Cheese Slices",
+     "brand": "Amul",
+     "size": "200 g",
+     "price": 14000,
+     "mrp": 14500,
+     "image": "https://cdn.dmart.in/images/products/MAY130000383xx3MAY24_5_P.jpg",
+     "category": "Cheese",
+     "group": "dairy"
+    },
+    {
+     "productId": "14152",
+     "name": "Pillsbury Chakki Fresh Wheat Atta",
+     "brand": "Pillsbury",
+     "size": "10 kg",
+     "price": 41600,
+     "mrp": 60600,
+     "image": "https://cdn.dmart.in/images/products/DEC110000184xx26DEC24_5_P.jpg",
+     "category": "Atta",
+     "group": "staples"
+    },
+    {
+     "productId": "1697522",
+     "name": "DMart Swaad Chana Dal",
+     "brand": "DMart Swaad",
+     "size": "1 kg",
+     "price": 11000,
+     "mrp": 14200,
+     "image": "https://cdn.dmart.in/images/products/FEB110004835xx14FEB25_3_P.jpg",
+     "category": "Chana Dal",
+     "group": "staples"
+    },
+    {
+     "productId": "15501",
+     "name": "Kurkure Masala Munch",
+     "brand": "Kurkure",
+     "size": "94 g",
+     "price": 2100,
+     "mrp": 3500,
+     "image": "https://cdn.dmart.in/images/products/JAN120002252xx5JAN24_4_P.jpg",
+     "category": "Puffs",
+     "group": "packaged"
+    },
+    {
+     "productId": "367782",
+     "name": "Giffy Concentrated Dish Wash Gel",
+     "brand": "Giffy",
+     "size": "750 ml",
+     "price": 16100,
+     "mrp": 19900,
+     "image": "https://cdn.dmart.in/images/products/SEP150002922xx15SEP26vvG_4_P.jpg",
+     "category": "Dishwash Liquids",
+     "group": "home"
+    },
+    {
+     "productId": "1603626",
+     "name": "Lizol Shakti Disinfectant Floor Cleaner Rose Fresh",
+     "brand": "Lizol",
+     "size": "900 ml",
+     "price": 12100,
+     "mrp": 13500,
+     "image": "https://cdn.dmart.in/images/products/MAY150006938xx27MAY26vvG900ml_5_P.jpg",
+     "category": "Floor Cleaners",
+     "group": "home"
+    }
+   ]
   }
  ]
 }
