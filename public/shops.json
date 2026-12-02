@@ -5895,6 +5895,105 @@
      "group": "home"
     }
    ]
+  },
+  {
+   "no": 69,
+   "date": "2026-12-03",
+   "store": "DMart Ready",
+   "location": "Mumbai (Andheri)",
+   "pricesAt": "2026-12-02T06:08:28.431Z",
+   "total": 121500,
+   "mrpTotal": 139300,
+   "items": [
+    {
+     "productId": "237544",
+     "name": "Fresh Capsicum Green (Shimla Mirch)",
+     "brand": "",
+     "size": "500 g",
+     "price": 4000,
+     "mrp": 5000,
+     "image": "https://cdn.dmart.in/images/products/JUN250000007xx25JUN26vvG1kg_5_P.jpg",
+     "category": "Vegetables",
+     "group": "fresh"
+    },
+    {
+     "productId": "113004",
+     "name": "Amul Processed Cheese Cubes",
+     "brand": "Amul",
+     "size": "200 g",
+     "price": 12800,
+     "mrp": 13500,
+     "image": "https://cdn.dmart.in/images/products/JAN130000381xx21JAN23_5_P.jpg",
+     "category": "Cheese",
+     "group": "dairy"
+    },
+    {
+     "productId": "14189",
+     "name": "Everest Garam Masala",
+     "brand": "EVEREST",
+     "size": "100 g",
+     "price": 10000,
+     "mrp": 11500,
+     "image": "https://cdn.dmart.in/images/products/NOV110000252xx7NOV26vvG_4_P.jpg",
+     "category": "Powdered Spices",
+     "group": "staples"
+    },
+    {
+     "productId": "14213",
+     "name": "Saffola Gold Multi-Source Edible Oil",
+     "brand": "Saffola",
+     "size": "2.73 kg",
+     "price": 60400,
+     "mrp": 66000,
+     "image": "https://cdn.dmart.in/images/products/JUL110003468xx15JUL25_5_P.jpg",
+     "category": "Blended Oil",
+     "group": "staples"
+    },
+    {
+     "productId": "268546",
+     "name": "Catch Sprinklers Black Salt",
+     "brand": "Catch",
+     "size": "200 g",
+     "price": 3900,
+     "mrp": 4700,
+     "image": "https://cdn.dmart.in/images/products/JUL110001025xx22JUL26vvF200g_5_P.jpg",
+     "category": "Salt",
+     "group": "staples"
+    },
+    {
+     "productId": "1830118",
+     "name": "Wok Tok By Veeba Red Chilli Sauce",
+     "brand": "Wok Tok by Veeba",
+     "size": "200 g",
+     "price": 3300,
+     "mrp": 5600,
+     "image": "https://cdn.dmart.in/images/products/OCT120008493xx20OCT26vvG200_5_P.jpg",
+     "category": "Sauce",
+     "group": "packaged"
+    },
+    {
+     "productId": "14962",
+     "name": "Sparkle Disinfectant Floor Cleaner - Floral",
+     "brand": "Sparkle",
+     "size": "1 L",
+     "price": 9900,
+     "mrp": 14500,
+     "image": "https://cdn.dmart.in/images/products/JAN150000355xx11JAN24_4_P.jpg",
+     "category": "Floor Cleaners",
+     "group": "home"
+    },
+    {
+     "productId": "111015",
+     "name": "Navratna Ayurvedic Oil",
+     "brand": "Navratna",
+     "size": "200 ml",
+     "price": 17200,
+     "mrp": 18500,
+     "image": "https://cdn.dmart.in/images/products/LHAIROIL200mlNavr2xx280421_5_P.jpg",
+     "category": "Hair Oils",
+     "group": "personal"
+    }
+   ]
   }
  ]
 }
