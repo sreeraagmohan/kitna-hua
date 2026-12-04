@@ -5994,6 +5994,94 @@
      "group": "personal"
     }
    ]
+  },
+  {
+   "no": 70,
+   "date": "2026-12-04",
+   "store": "DMart Ready",
+   "location": "Mumbai (Andheri)",
+   "pricesAt": "2026-12-03T06:08:22.240Z",
+   "total": 123200,
+   "mrpTotal": 169400,
+   "items": [
+    {
+     "productId": "367730",
+     "name": "Fresh Dragon Fruit (Pitaya)  (Approx. 300 - 400 g)",
+     "brand": "",
+     "size": "1 U",
+     "price": 10100,
+     "mrp": 11500,
+     "image": "https://cdn.dmart.in/images/products/KFRUITS1pc9XX201118_5_P.jpg",
+     "category": "Fruits",
+     "group": "fresh"
+    },
+    {
+     "productId": "14343",
+     "name": "Amulya Dairy Whitener Milk Powder",
+     "brand": "Amulya",
+     "size": "500 g",
+     "price": 24500,
+     "mrp": 25500,
+     "image": "https://cdn.dmart.in/images/products/MAY130000014xx3MAY24_5_P.jpg",
+     "category": "Cream & Milk Powder",
+     "group": "dairy"
+    },
+    {
+     "productId": "1855829",
+     "name": "Tata Sendha + Salt",
+     "brand": "Tata",
+     "size": "1 kg",
+     "price": 4900,
+     "mrp": 6500,
+     "image": "https://cdn.dmart.in/images/products/DEC110005393xx22DEC25_5_P.jpg",
+     "category": "Salt",
+     "group": "staples"
+    },
+    {
+     "productId": "1615045",
+     "name": "Tata Simply Better Cold Pressed Groundnut Oil",
+     "brand": "Tata Simply Better",
+     "size": "910 g",
+     "price": 34000,
+     "mrp": 52500,
+     "image": "https://cdn.dmart.in/images/products/SEP110004517xx9SEP24_5_P.jpg",
+     "category": "Groundnut Oil",
+     "group": "staples"
+    },
+    {
+     "productId": "15112",
+     "name": "DMart Premia Sugar",
+     "brand": "DMart Premia",
+     "size": "5 kg",
+     "price": 33200,
+     "mrp": 41000,
+     "image": "https://cdn.dmart.in/images/products/OCT110000380xx7OCT26vvG5kg_5_P.jpg",
+     "category": "Sugar",
+     "group": "staples"
+    },
+    {
+     "productId": "1730066",
+     "name": "Borges Macaroni Durum Wheat Pasta",
+     "brand": "Borges",
+     "size": "1 kg",
+     "price": 13000,
+     "mrp": 28000,
+     "image": "https://cdn.dmart.in/images/products/APR120007929xx11APR25_4_P.jpg",
+     "category": "Pasta",
+     "group": "packaged"
+    },
+    {
+     "productId": "927001",
+     "name": "Moti Haldi Ubtan Soap",
+     "brand": "Moti",
+     "size": "75 g",
+     "price": 3500,
+     "mrp": 4400,
+     "image": "https://cdn.dmart.in/images/products/OCT140003630xx12OCT21_5_P.jpg",
+     "category": "Bath Soaps & Bars",
+     "group": "personal"
+    }
+   ]
   }
  ]
 }
