@@ -6082,6 +6082,83 @@
      "group": "personal"
     }
    ]
+  },
+  {
+   "no": 71,
+   "date": "2026-12-05",
+   "store": "DMart Ready",
+   "location": "Mumbai (Andheri)",
+   "pricesAt": "2026-12-04T13:23:46.451Z",
+   "total": 101400,
+   "mrpTotal": 147800,
+   "items": [
+    {
+     "productId": "1840574",
+     "name": "Fresh Dry Ber",
+     "brand": "0",
+     "size": "100 g",
+     "price": 2300,
+     "mrp": 3000,
+     "image": "https://cdn.dmart.in/images/products/NOV250000837xx24NOV25_5_P.jpg",
+     "category": "Fruits",
+     "group": "fresh"
+    },
+    {
+     "productId": "113019",
+     "name": "Britannia Cheese Slices",
+     "brand": "Britannia",
+     "size": "400 g",
+     "price": 24000,
+     "mrp": 48000,
+     "image": "https://cdn.dmart.in/images/products/JUN130000393xx16JUN26vvG_5_P.jpg",
+     "category": "Cheese",
+     "group": "dairy"
+    },
+    {
+     "productId": "45594",
+     "name": "Satyam Khobra (Coconut)",
+     "brand": "Satyam",
+     "size": "200 g",
+     "price": 15800,
+     "mrp": 16800,
+     "image": "https://cdn.dmart.in/images/products/JWholeSpices200gmSTYM552xx205021_6_P.jpg",
+     "category": "Whole Spices",
+     "group": "staples"
+    },
+    {
+     "productId": "14153",
+     "name": "Samrat MP Chakki Wheat Atta",
+     "brand": "Samrat",
+     "size": "10 kg",
+     "price": 43900,
+     "mrp": 58000,
+     "image": "https://cdn.dmart.in/images/products/JUN110000177xx28JUN22_4_P.jpg",
+     "category": "Atta",
+     "group": "staples"
+    },
+    {
+     "productId": "13577",
+     "name": "Dr. Oetker FunFoods Pasta & Pizza Red Sauce",
+     "brand": "FunFoods",
+     "size": "750 g",
+     "price": 13000,
+     "mrp": 19500,
+     "image": "https://cdn.dmart.in/images/products/AUG120000528xx21AUG26vvF750g_5_P.jpg",
+     "category": "Sauce",
+     "group": "packaged"
+    },
+    {
+     "productId": "164005",
+     "name": "Nestle Kitkat Chocolate",
+     "brand": "Nestle Kit Kat",
+     "size": "28.5 g",
+     "price": 2400,
+     "mrp": 2500,
+     "image": "https://cdn.dmart.in/images/products/APR120003346xx2APR26vvG28.5g_4_P.jpg",
+     "category": "Chocolates",
+     "group": "packaged"
+    }
+   ]
   }
  ]
 }
