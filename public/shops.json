@@ -6159,6 +6159,83 @@
      "group": "packaged"
     }
    ]
+  },
+  {
+   "no": 72,
+   "date": "2026-12-06",
+   "store": "DMart Ready",
+   "location": "Mumbai (Andheri)",
+   "pricesAt": "2026-12-06T00:08:25.816Z",
+   "total": 99200,
+   "mrpTotal": 138400,
+   "items": [
+    {
+     "productId": "367691",
+     "name": "Fresh Delhi Carrot (Gajar)",
+     "brand": "",
+     "size": "500 g",
+     "price": 4500,
+     "mrp": 6000,
+     "image": "https://cdn.dmart.in/images/products/KVEGETABLES500gm5XX141118_1_P.jpg",
+     "category": "Vegetables",
+     "group": "fresh"
+    },
+    {
+     "productId": "174504",
+     "name": "Gowardhan Paneer Classic Block",
+     "brand": "Gowardhan",
+     "size": "500 g",
+     "price": 20700,
+     "mrp": 27000,
+     "image": "https://cdn.dmart.in/images/products/AUG130000428xx17AUG26vvG_5_P.jpg",
+     "category": "Paneer / Tofu / Soya",
+     "group": "dairy"
+    },
+    {
+     "productId": "850564",
+     "name": "RRO Primio Gold Filtered Groundnut Oil",
+     "brand": "RRO",
+     "size": "870 g",
+     "price": 20200,
+     "mrp": 27500,
+     "image": "https://cdn.dmart.in/images/products/DEC110003111xx21DEC25vvG870g_5_P.jpg",
+     "category": "Groundnut Oil",
+     "group": "staples"
+    },
+    {
+     "productId": "15158",
+     "name": "DMart Premia Green Elaichi",
+     "brand": "DMart Premia",
+     "size": "50 g",
+     "price": 31700,
+     "mrp": 43900,
+     "image": "https://cdn.dmart.in/images/products/OCT110000412xx7OCT26vvG50g_5_P.jpg",
+     "category": "Whole Spices",
+     "group": "staples"
+    },
+    {
+     "productId": "13627",
+     "name": "Ching's Schezwan Chutney",
+     "brand": "Ching's",
+     "size": "590 g",
+     "price": 10000,
+     "mrp": 19000,
+     "image": "https://cdn.dmart.in/images/products/DEC120001409xx11DEC24_4_P.jpg",
+     "category": "Chutney & Chutney Powder",
+     "group": "packaged"
+    },
+    {
+     "productId": "1896579",
+     "name": "Sensodyne Pronamel Daily Protection Toothpaste",
+     "brand": "Sensodyne",
+     "size": "70 g",
+     "price": 12100,
+     "mrp": 15000,
+     "image": "https://cdn.dmart.in/images/products/JUL140007310xx3JUL25vvG70g_4_P.jpg",
+     "category": "Toothpaste",
+     "group": "personal"
+    }
+   ]
   }
  ]
 }
