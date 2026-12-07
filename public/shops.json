@@ -6236,6 +6236,94 @@
      "group": "personal"
     }
    ]
+  },
+  {
+   "no": 73,
+   "date": "2026-12-07",
+   "store": "DMart Ready",
+   "location": "Mumbai (Andheri)",
+   "pricesAt": "2026-12-07T00:17:36.670Z",
+   "total": 105200,
+   "mrpTotal": 140400,
+   "items": [
+    {
+     "productId": "1610120",
+     "name": "Fresh Coconut Small  (Approx. 250-350 g)",
+     "brand": "Malgudi",
+     "size": "1 U",
+     "price": 2500,
+     "mrp": 3000,
+     "image": "https://cdn.dmart.in/images/products/JUL250000269xx2JUL24_5_P.jpg",
+     "category": "Fruits",
+     "group": "fresh"
+    },
+    {
+     "productId": "113012",
+     "name": "Gowardhan Go Cheese Slices - Plain",
+     "brand": "Gowardhan",
+     "size": "200 g",
+     "price": 9900,
+     "mrp": 16000,
+     "image": "https://cdn.dmart.in/images/products/OCT130000408xx19OCT26_5_P.jpg",
+     "category": "Cheese",
+     "group": "dairy"
+    },
+    {
+     "productId": "14118",
+     "name": "Aashirvaad Select Sharbati Wheat Atta",
+     "brand": "Aashirvaad",
+     "size": "5 kg",
+     "price": 32100,
+     "mrp": 38400,
+     "image": "https://cdn.dmart.in/images/products/SEP110000182xx28SEP26vvG5kg_5_P.jpg",
+     "category": "Atta",
+     "group": "staples"
+    },
+    {
+     "productId": "15147",
+     "name": "DMart Premia Green Elaichi Eco",
+     "brand": "DMart Premia",
+     "size": "25 g",
+     "price": 12000,
+     "mrp": 16100,
+     "image": "https://cdn.dmart.in/images/products/OCT110003147xx7OCT26vvG25g_5_P.jpg",
+     "category": "Whole Spices",
+     "group": "staples"
+    },
+    {
+     "productId": "836531",
+     "name": "Cadbury Gems Chocolatey Mini Treats Pack",
+     "brand": "Cadbury Gems",
+     "size": "94.04 g",
+     "price": 7000,
+     "mrp": 10000,
+     "image": "https://cdn.dmart.in/images/products/JUL120004762xx18JUL26vvF9404g_5_P.jpg",
+     "category": "Chocolates",
+     "group": "packaged"
+    },
+    {
+     "productId": "14401",
+     "name": "Dove Daily Shine Hair Therapy Shampoo",
+     "brand": "Dove",
+     "size": "180 ml",
+     "price": 17700,
+     "mrp": 18900,
+     "image": "https://cdn.dmart.in/images/products/MAY140002003xx6MAY26vvG_5_P.jpg",
+     "category": "Hair Shampoos",
+     "group": "personal"
+    },
+    {
+     "productId": "237587",
+     "name": "Colgate Swarna Vedshakti Toothpaste",
+     "brand": "Colgate",
+     "size": "2x200 g",
+     "price": 24000,
+     "mrp": 38000,
+     "image": "https://cdn.dmart.in/images/products/FEB140001542xx25FEB26_5_P.jpg",
+     "category": "Toothpaste",
+     "group": "personal"
+    }
+   ]
   }
  ]
 }
