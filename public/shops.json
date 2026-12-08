@@ -6324,6 +6324,105 @@
      "group": "personal"
     }
    ]
+  },
+  {
+   "no": 74,
+   "date": "2026-12-08",
+   "store": "DMart Ready",
+   "location": "Mumbai (Andheri)",
+   "pricesAt": "2026-12-08T02:08:23.982Z",
+   "total": 171600,
+   "mrpTotal": 199500,
+   "items": [
+    {
+     "productId": "1674093",
+     "name": "Fresh Nendran Banana (Kela)",
+     "brand": "",
+     "size": "500 g",
+     "price": 8500,
+     "mrp": 9000,
+     "image": "https://cdn.dmart.in/images/products/DEC250000429xx17DEC24_5_P.jpg",
+     "category": "Fruits",
+     "group": "fresh"
+    },
+    {
+     "productId": "1640531",
+     "name": "Fresh Colocasia (Arbi)",
+     "brand": "Malgudi",
+     "size": "250 g",
+     "price": 2100,
+     "mrp": 2500,
+     "image": "https://cdn.dmart.in/images/products/KVEGETABLES500gm23xx230920_3_P.jpg",
+     "category": "Vegetables",
+     "group": "fresh"
+    },
+    {
+     "productId": "14341",
+     "name": "Amul Slim-n-Trim Skimmed Milk",
+     "brand": "Amul",
+     "size": "1 L",
+     "price": 8200,
+     "mrp": 8800,
+     "image": "https://cdn.dmart.in/images/products/MAY130000022xx3MAY24_5_P.jpg",
+     "category": "Milk",
+     "group": "dairy"
+    },
+    {
+     "productId": "49045",
+     "name": "Chitale Dairy Ghee Box",
+     "brand": "Chitale Dairy",
+     "size": "452 g",
+     "price": 40800,
+     "mrp": 43000,
+     "image": "https://cdn.dmart.in/images/products/KPGheeCTL827xx310521_5_P.jpg",
+     "category": "Ghee",
+     "group": "staples"
+    },
+    {
+     "productId": "15140",
+     "name": "DMart Premia Black Pepper",
+     "brand": "DMart Premia",
+     "size": "100 g",
+     "price": 13800,
+     "mrp": 19000,
+     "image": "https://cdn.dmart.in/images/products/OCT110000286xx7OCT26vvG100g_5_P.jpg",
+     "category": "Whole Spices",
+     "group": "staples"
+    },
+    {
+     "productId": "165010",
+     "name": "Top Ramen Masala Noodles",
+     "brand": "Top Ramen",
+     "size": "480 g",
+     "price": 8800,
+     "mrp": 11200,
+     "image": "https://cdn.dmart.in/images/products/JUN120000768xx17JUN22_5_P.jpg",
+     "category": "Instant Noodles",
+     "group": "packaged"
+    },
+    {
+     "productId": "517042",
+     "name": "Girnar Royal Assam CTC Leaf Tea Jar",
+     "brand": "Girnar",
+     "size": "1 kg",
+     "price": 55400,
+     "mrp": 66000,
+     "image": "https://cdn.dmart.in/images/products/FEB130000634xx0FEB25vvG_4_P.jpg",
+     "category": "Tea",
+     "group": "drinks"
+    },
+    {
+     "productId": "14514",
+     "name": "Pond's Dreamflower Fragrant Talcum Powder - Pink Lily",
+     "brand": "Pond's",
+     "size": "300 g",
+     "price": 34000,
+     "mrp": 40000,
+     "image": "https://cdn.dmart.in/images/products/DEC140000533xx23DEC25vvG300g_4_P.jpg",
+     "category": "Talcum Powders",
+     "group": "personal"
+    }
+   ]
   }
  ]
 }
