@@ -6423,6 +6423,94 @@
      "group": "personal"
     }
    ]
+  },
+  {
+   "no": 75,
+   "date": "2026-12-09",
+   "store": "DMart Ready",
+   "location": "Mumbai (Andheri)",
+   "pricesAt": "2026-12-09T04:08:38.785Z",
+   "total": 111200,
+   "mrpTotal": 131100,
+   "items": [
+    {
+     "productId": "658602",
+     "name": "Fresh Apple Green (Seb)",
+     "brand": "",
+     "size": "4 N",
+     "price": 25200,
+     "mrp": 32500,
+     "image": "https://cdn.dmart.in/images/products/LSSONFRUITS4U016xx230120_5_P.jpg",
+     "category": "Fruits",
+     "group": "fresh"
+    },
+    {
+     "productId": "1665770",
+     "name": "Fresh Cauliflower  (Approx. 400 - 600 g)",
+     "brand": "Malgudi",
+     "size": "1 U",
+     "price": 3600,
+     "mrp": 4500,
+     "image": "https://cdn.dmart.in/images/products/Nov250000362xx21Nov24_5_P.jpg",
+     "category": "Vegetables",
+     "group": "fresh"
+    },
+    {
+     "productId": "113003",
+     "name": "Amul Butter",
+     "brand": "Amul",
+     "size": "100 g",
+     "price": 6500,
+     "mrp": 6600,
+     "image": "https://cdn.dmart.in/images/products/DEC130000379xx16DEC22_5_P.jpg",
+     "category": "Butter",
+     "group": "dairy"
+    },
+    {
+     "productId": "15119",
+     "name": "DMart Premia Haldi Powder",
+     "brand": "DMart Premia",
+     "size": "100 g",
+     "price": 3100,
+     "mrp": 4500,
+     "image": "https://cdn.dmart.in/images/products/OCT110000219xx8OCT26vvG100g_5_P.jpg",
+     "category": "Powdered Spices",
+     "group": "staples"
+    },
+    {
+     "productId": "1069584",
+     "name": "Daawat Lachkari Wada Kolam Rice",
+     "brand": "Daawat",
+     "size": "5 kg",
+     "price": 50900,
+     "mrp": 55000,
+     "image": "https://cdn.dmart.in/images/products/MAR110003440xx20MAR26vvG5kgs_5_P.jpg",
+     "category": "Kolam Rice",
+     "group": "staples"
+    },
+    {
+     "productId": "13538",
+     "name": "Lotte Choco Pie",
+     "brand": "Lotte",
+     "size": "300 g",
+     "price": 12500,
+     "mrp": 18000,
+     "image": "https://cdn.dmart.in/images/products/JUN120000020xx5JUN25_5_P.jpg",
+     "category": "Cream Biscuits",
+     "group": "packaged"
+    },
+    {
+     "productId": "14667",
+     "name": "Parachute Advanced Jasmine Hair Oil",
+     "brand": "Parachute",
+     "size": "190 ml",
+     "price": 9400,
+     "mrp": 10000,
+     "image": "https://cdn.dmart.in/images/products/MAR140000861xx5MAR26vvF190ml_5_P.jpg",
+     "category": "Hair Oils",
+     "group": "personal"
+    }
+   ]
   }
  ]
 }
