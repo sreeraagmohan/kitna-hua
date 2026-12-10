@@ -6511,6 +6511,94 @@
      "group": "personal"
     }
    ]
+  },
+  {
+   "no": 76,
+   "date": "2026-12-10",
+   "store": "DMart Ready",
+   "location": "Mumbai (Andheri)",
+   "pricesAt": "2026-12-10T04:08:39.422Z",
+   "total": 102300,
+   "mrpTotal": 119800,
+   "items": [
+    {
+     "productId": "408568",
+     "name": "Fresh Indian Gooseberry (Amla)",
+     "brand": "",
+     "size": "250 g",
+     "price": 2600,
+     "mrp": 3200,
+     "image": "https://cdn.dmart.in/images/products/KFRUITS250gm8XX261218_5_P.jpg",
+     "category": "Vegetables",
+     "group": "fresh"
+    },
+    {
+     "productId": "1271001",
+     "name": "Chitale Pasteurised Table Butter",
+     "brand": "Chitale Dairy",
+     "size": "100 g",
+     "price": 6400,
+     "mrp": 7000,
+     "image": "https://cdn.dmart.in/images/products/FEB130001987xx28FEB23_5_P.jpg",
+     "category": "Butter",
+     "group": "dairy"
+    },
+    {
+     "productId": "137001",
+     "name": "DMart Premia Rava",
+     "brand": "DMart Premia",
+     "size": "500 g",
+     "price": 2800,
+     "mrp": 3700,
+     "image": "https://cdn.dmart.in/images/products/OCT110004067xx7OCT26vvG500gm_5_P.jpg",
+     "category": "Rava",
+     "group": "staples"
+    },
+    {
+     "productId": "14151",
+     "name": "Nature Fresh Sampoorna Superior MP Wheat Atta",
+     "brand": "Nature Fresh",
+     "size": "5 kg",
+     "price": 24500,
+     "mrp": 27500,
+     "image": "https://cdn.dmart.in/images/products/AUG110001628xx21AUG26_5_P.jpg",
+     "category": "Atta",
+     "group": "staples"
+    },
+    {
+     "productId": "1686106",
+     "name": "Masterchow Asli Chinese Chilli Garlic Cooking Sauce",
+     "brand": "Masterchow",
+     "size": "220 g",
+     "price": 9900,
+     "mrp": 14000,
+     "image": "https://cdn.dmart.in/images/products/JAN120007717xx20JAN25_5_P.jpg",
+     "category": "Sauce",
+     "group": "packaged"
+    },
+    {
+     "productId": "148510",
+     "name": "Ferrero Rocher - 4 Pieces",
+     "brand": "Ferrero Rocher",
+     "size": "50 g",
+     "price": 16700,
+     "mrp": 17900,
+     "image": "https://cdn.dmart.in/images/products/NOV120000757xx19NOV26vvG_5_P.jpg",
+     "category": "Chocolates",
+     "group": "packaged"
+    },
+    {
+     "productId": "14985",
+     "name": "Comfort After Wash Fabric Conditioner - Lily Fresh Pouch",
+     "brand": "Comfort",
+     "size": "2 L",
+     "price": 39400,
+     "mrp": 46500,
+     "image": "https://cdn.dmart.in/images/products/NOV150001461xx2NOV26vvG2l_5_P.jpg",
+     "category": "Fabric Care",
+     "group": "home"
+    }
+   ]
   }
  ]
 }
