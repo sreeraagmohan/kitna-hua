@@ -6599,6 +6599,83 @@
      "group": "home"
     }
    ]
+  },
+  {
+   "no": 77,
+   "date": "2026-12-11",
+   "store": "DMart Ready",
+   "location": "Mumbai (Andheri)",
+   "pricesAt": "2026-12-10T04:08:39.422Z",
+   "total": 84800,
+   "mrpTotal": 120300,
+   "items": [
+    {
+     "productId": "237548",
+     "name": "Ginger (Adrak)",
+     "brand": "",
+     "size": "200 g",
+     "price": 2000,
+     "mrp": 3500,
+     "image": "https://cdn.dmart.in/images/products/JUN250000010xx25JUN26vvG1kg_5_P.jpg",
+     "category": "Vegetables",
+     "group": "fresh"
+    },
+    {
+     "productId": "747988",
+     "name": "Milky Mist Cheese Slices",
+     "brand": "Milky Mist",
+     "size": "440 g",
+     "price": 25200,
+     "mrp": 49900,
+     "image": "https://cdn.dmart.in/images/products/JAN130001167xx29JAN26vvG440g_5_P.jpg",
+     "category": "Cheese",
+     "group": "dairy"
+    },
+    {
+     "productId": "14107",
+     "name": "Sugar Free Natura Powder",
+     "brand": "Sugar Free",
+     "size": "100 g",
+     "price": 14700,
+     "mrp": 15400,
+     "image": "https://cdn.dmart.in/images/products/OCT110000387xx21OCT26vvG100g_5_P.jpg",
+     "category": "Sugar Substitutes",
+     "group": "staples"
+    },
+    {
+     "productId": "102003",
+     "name": "DMart Premia Hing Powder",
+     "brand": "DMart Premia",
+     "size": "50 g",
+     "price": 5700,
+     "mrp": 9500,
+     "image": "https://cdn.dmart.in/images/products/MAR200005171xx8MAR24_4_P.jpg",
+     "category": "Powdered Spices",
+     "group": "staples"
+    },
+    {
+     "productId": "13782",
+     "name": "Haldiram's Khatta Meetha",
+     "brand": "Haldiram's",
+     "size": "1 kg",
+     "price": 25100,
+     "mrp": 28500,
+     "image": "https://cdn.dmart.in/images/products/JUN120000453xx20JUN26vv1kg_5_P.jpg",
+     "category": "Sev & Mixtures",
+     "group": "packaged"
+    },
+    {
+     "productId": "367518",
+     "name": "Girnar Cardamom Instant Premix Chai",
+     "brand": "Girnar",
+     "size": "140 g",
+     "price": 12100,
+     "mrp": 13500,
+     "image": "https://cdn.dmart.in/images/products/NOV130000509xx5NOV26vvG_5_P.jpg",
+     "category": "Tea",
+     "group": "drinks"
+    }
+   ]
   }
  ]
 }
