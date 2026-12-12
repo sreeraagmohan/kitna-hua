@@ -6676,6 +6676,94 @@
      "group": "drinks"
     }
    ]
+  },
+  {
+   "no": 78,
+   "date": "2026-12-12",
+   "store": "DMart Ready",
+   "location": "Mumbai (Andheri)",
+   "pricesAt": "2026-12-11T18:34:30.731Z",
+   "total": 102900,
+   "mrpTotal": 126400,
+   "items": [
+    {
+     "productId": "452507",
+     "name": "Fresh Sambhar Onion (Madras Onion)",
+     "brand": "",
+     "size": "500 g",
+     "price": 13900,
+     "mrp": 16000,
+     "image": "https://cdn.dmart.in/images/products/KFRESHVEGE500gm014xx230920_3_P.jpg",
+     "category": "Vegetables",
+     "group": "fresh"
+    },
+    {
+     "productId": "720025",
+     "name": "Mother Dairy Toned Milk",
+     "brand": "Mother Dairy",
+     "size": "1 L",
+     "price": 7300,
+     "mrp": 7700,
+     "image": "https://cdn.dmart.in/images/products/APR130000910xx2APR22_5_P.jpg",
+     "category": "Milk",
+     "group": "dairy"
+    },
+    {
+     "productId": "15153",
+     "name": "DMart Premia Rai",
+     "brand": "DMart Premia",
+     "size": "500 g",
+     "price": 7300,
+     "mrp": 8400,
+     "image": "https://cdn.dmart.in/images/products/OCT110000450xx7OCT26vvG500g_5_P.jpg",
+     "category": "Whole Spices",
+     "group": "staples"
+    },
+    {
+     "productId": "113075",
+     "name": "Fortune Chana Dal Besan",
+     "brand": "Fortune",
+     "size": "1 kg",
+     "price": 11900,
+     "mrp": 17900,
+     "image": "https://cdn.dmart.in/images/products/MAY110000809xx21MAY26vvF1kg_4_P.jpg",
+     "category": "Besan",
+     "group": "staples"
+    },
+    {
+     "productId": "14150",
+     "name": "Aashirvaad Superior MP Wheat Atta",
+     "brand": "Aashirvaad",
+     "size": "5 kg",
+     "price": 26300,
+     "mrp": 31900,
+     "image": "https://cdn.dmart.in/images/products/MAY110000180XX29MAY26_4_P.jpg",
+     "category": "Atta",
+     "group": "staples"
+    },
+    {
+     "productId": "13658",
+     "name": "Bagrry's White Oats",
+     "brand": "Bagrry's",
+     "size": "1 kg",
+     "price": 15900,
+     "mrp": 22800,
+     "image": "https://cdn.dmart.in/images/products/FEB120000134xx6FEB25_5_P.jpg",
+     "category": "Oats",
+     "group": "packaged"
+    },
+    {
+     "productId": "1458005",
+     "name": "Dettol Skincare Soap",
+     "brand": "Dettol",
+     "size": "4x150 g",
+     "price": 20300,
+     "mrp": 21700,
+     "image": "https://cdn.dmart.in/images/products/NOV140005395xx11NOV26vvG4x150g_5_P.jpg",
+     "category": "Bath Soaps & Bars",
+     "group": "personal"
+    }
+   ]
   }
  ]
 }
