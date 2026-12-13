@@ -6764,6 +6764,83 @@
      "group": "personal"
     }
    ]
+  },
+  {
+   "no": 79,
+   "date": "2026-12-13",
+   "store": "DMart Ready",
+   "location": "Mumbai (Andheri)",
+   "pricesAt": "2026-12-13T08:58:55.906Z",
+   "total": 76200,
+   "mrpTotal": 119300,
+   "items": [
+    {
+     "productId": "279552",
+     "name": "Fresh Beetroot (Chukandar)",
+     "brand": "",
+     "size": "500 g",
+     "price": 2700,
+     "mrp": 4000,
+     "image": "https://cdn.dmart.in/images/products/JULY250000018xx03JULY26_5_P.jpg",
+     "category": "Vegetables",
+     "group": "fresh"
+    },
+    {
+     "productId": "714648",
+     "name": "Gemini Pure Groundnut Oil Pouch",
+     "brand": "Gemini",
+     "size": "870 g",
+     "price": 19900,
+     "mrp": 25500,
+     "image": "https://cdn.dmart.in/images/products/JUN110001910xx6JUN25_4_P.jpg",
+     "category": "Groundnut Oil",
+     "group": "staples"
+    },
+    {
+     "productId": "14200",
+     "name": "Charminar Long Grain Rice",
+     "brand": "Kohinoor",
+     "size": "5 kg",
+     "price": 37900,
+     "mrp": 68000,
+     "image": "https://cdn.dmart.in/images/products/SEP110000367xx28SEP26_5_P.jpg",
+     "category": "Other Rice",
+     "group": "staples"
+    },
+    {
+     "productId": "1972073",
+     "name": "Home Chef Tomato Ketchup",
+     "brand": "Home Chef",
+     "size": "850 g",
+     "price": 6400,
+     "mrp": 10000,
+     "image": "https://cdn.dmart.in/images/products/AUG120009389XX21AUG26vvG850g_5_P.jpg",
+     "category": "Ketchup",
+     "group": "packaged"
+    },
+    {
+     "productId": "739725",
+     "name": "Raw Pressery Coconut Water",
+     "brand": "Raw Pressery",
+     "size": "200 ml",
+     "price": 4500,
+     "mrp": 6500,
+     "image": "https://cdn.dmart.in/images/products/NOV130001121xx14NOV24_5_P.jpg",
+     "category": "Juices",
+     "group": "drinks"
+    },
+    {
+     "productId": "15009",
+     "name": "Vim Dishwash Bar",
+     "brand": "Vim",
+     "size": "5x110 g",
+     "price": 4800,
+     "mrp": 5300,
+     "image": "https://cdn.dmart.in/images/products/AUG150005483xx1AUG23_5_P.jpg",
+     "category": "Dishwash Bars",
+     "group": "home"
+    }
+   ]
   }
  ]
 }
