@@ -6841,6 +6841,105 @@
      "group": "home"
     }
    ]
+  },
+  {
+   "no": 80,
+   "date": "2026-12-14",
+   "store": "DMart Ready",
+   "location": "Mumbai (Andheri)",
+   "pricesAt": "2026-12-14T00:08:21.746Z",
+   "total": 76100,
+   "mrpTotal": 89100,
+   "items": [
+    {
+     "productId": "1674130",
+     "name": "Fresh Bottle Gourd (approx. 500-750 g)",
+     "brand": "",
+     "size": "1 U",
+     "price": 3300,
+     "mrp": 4000,
+     "image": "https://cdn.dmart.in/images/products/DEC250000466xx17DEC24_5_P.jpg",
+     "category": "Vegetables",
+     "group": "fresh"
+    },
+    {
+     "productId": "634597",
+     "name": "Nandini Good Life Toned Milk",
+     "brand": "Nandini",
+     "size": "1 L",
+     "price": 7900,
+     "mrp": 8400,
+     "image": "https://cdn.dmart.in/images/products/MAY130000669xx12MAY26vvF1l_5_P.jpg",
+     "category": "Milk",
+     "group": "dairy"
+    },
+    {
+     "productId": "146008",
+     "name": "DMart Premia Udid (Urad) Dal Chilti",
+     "brand": "DMart Premia",
+     "size": "500 g",
+     "price": 8800,
+     "mrp": 12100,
+     "image": "https://cdn.dmart.in/images/products/NOV110004164xx17NOV26_5_P.jpg",
+     "category": "Urad Dal",
+     "group": "staples"
+    },
+    {
+     "productId": "15113",
+     "name": "DMart Premia Ajma",
+     "brand": "DMart Premia",
+     "size": "100 g",
+     "price": 4300,
+     "mrp": 5900,
+     "image": "https://cdn.dmart.in/images/products/OCT110000000xx06OCT26vvG100g_5_P.jpg",
+     "category": "Whole Spices",
+     "group": "staples"
+    },
+    {
+     "productId": "45571",
+     "name": "DMart Premia Sugar Buru",
+     "brand": "DMart Premia",
+     "size": "500 g",
+     "price": 5000,
+     "mrp": 6800,
+     "image": "https://cdn.dmart.in/images/products/DEC110000559xx10DEC22_5_P.jpg",
+     "category": "Sugar",
+     "group": "staples"
+    },
+    {
+     "productId": "13509",
+     "name": "Britannia 50-50 Maska Chaska Biscuits",
+     "brand": "Britannia 50-50",
+     "size": "100 g",
+     "price": 2800,
+     "mrp": 3000,
+     "image": "https://cdn.dmart.in/images/products/MAY120000041XX29MAY26_4_P.jpg",
+     "category": "Salty Biscuits",
+     "group": "packaged"
+    },
+    {
+     "productId": "1937024",
+     "name": "Happi Planet Kitchen Cleaner Spray",
+     "brand": "Happi Planet",
+     "size": "500 ml",
+     "price": 27800,
+     "mrp": 29900,
+     "image": "https://cdn.dmart.in/images/products/JUN150012296xx10JUN26vvG500ml_5_P.jpg",
+     "category": "Other Cleaners",
+     "group": "home"
+    },
+    {
+     "productId": "14685",
+     "name": "Godrej Cinthol Lime Soap",
+     "brand": "Cinthol",
+     "size": "4x100 g",
+     "price": 16200,
+     "mrp": 19000,
+     "image": "https://cdn.dmart.in/images/products/MAY140003020xx27MAY22_5_P.jpg",
+     "category": "Bath Soaps & Bars",
+     "group": "personal"
+    }
+   ]
   }
  ]
 }
