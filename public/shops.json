@@ -6940,6 +6940,94 @@
      "group": "personal"
     }
    ]
+  },
+  {
+   "no": 81,
+   "date": "2026-12-16",
+   "store": "DMart Ready",
+   "location": "Mumbai (Andheri)",
+   "pricesAt": "2026-12-15T15:32:11.961Z",
+   "total": 45400,
+   "mrpTotal": 60200,
+   "items": [
+    {
+     "productId": "1674110",
+     "name": "Fresh Raw Banana (Kela)",
+     "brand": "",
+     "size": "500 g",
+     "price": 5000,
+     "mrp": 6300,
+     "image": "https://cdn.dmart.in/images/products/JUN250000446xx27JUN26_5_P.jpg",
+     "category": "Vegetables",
+     "group": "fresh"
+    },
+    {
+     "productId": "1454040",
+     "name": "Haldiram's Nagpur Fresh Paneer",
+     "brand": "Haldiram's",
+     "size": "200 g",
+     "price": 8600,
+     "mrp": 12000,
+     "image": "https://cdn.dmart.in/images/products/OCT130002178xx15OCT26vvG200g_5_P.jpg",
+     "category": "Paneer / Tofu / Soya",
+     "group": "dairy"
+    },
+    {
+     "productId": "15168",
+     "name": "DMart Premia Lukhnowi Badishep",
+     "brand": "DMart Premia",
+     "size": "100 g",
+     "price": 5500,
+     "mrp": 6700,
+     "image": "https://cdn.dmart.in/images/products/FEB110000278xx16FEB26vvF100g_5_P.jpg",
+     "category": "Whole Spices",
+     "group": "staples"
+    },
+    {
+     "productId": "1649021",
+     "name": "DMart Premia Lapsi Rava Small",
+     "brand": "DMart Premia",
+     "size": "500 g",
+     "price": 3300,
+     "mrp": 4800,
+     "image": "https://cdn.dmart.in/images/products/OCT110004095xx7OCT26vvG500g_5_P.jpg",
+     "category": "Grains",
+     "group": "staples"
+    },
+    {
+     "productId": "1786638",
+     "name": "Parle-G Royale Biscuits",
+     "brand": "Parle",
+     "size": "360 g",
+     "price": 5700,
+     "mrp": 7500,
+     "image": "https://cdn.dmart.in/images/products/NOV120008187xx11NOV26vvG360g_5_P.jpg",
+     "category": "Glucose Biscuits",
+     "group": "packaged"
+    },
+    {
+     "productId": "552044",
+     "name": "Drenfix Drain Cleaner",
+     "brand": "Drenfix",
+     "size": "50 g",
+     "price": 1500,
+     "mrp": 3000,
+     "image": "https://cdn.dmart.in/images/products/JUN150001484xx2JUN22_4_P.jpg",
+     "category": "Other Cleaners",
+     "group": "home"
+    },
+    {
+     "productId": "18518",
+     "name": "Parachute Coconut Oil",
+     "brand": "Parachute",
+     "size": "300 ml",
+     "price": 15800,
+     "mrp": 19900,
+     "image": "https://cdn.dmart.in/images/products/SEP140000366xx12SEP25vvG300ml_5_P.jpg",
+     "category": "Hair Oils",
+     "group": "personal"
+    }
+   ]
   }
  ]
 }
