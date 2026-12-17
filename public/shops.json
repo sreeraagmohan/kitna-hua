@@ -7028,6 +7028,83 @@
      "group": "personal"
     }
    ]
+  },
+  {
+   "no": 82,
+   "date": "2026-12-17",
+   "store": "DMart Ready",
+   "location": "Mumbai (Andheri)",
+   "pricesAt": "2026-12-15T15:32:11.961Z",
+   "total": 58100,
+   "mrpTotal": 65800,
+   "items": [
+    {
+     "productId": "840509",
+     "name": "Fresh Tender Coconut (Nariyal Pani)",
+     "brand": "",
+     "size": "1 U",
+     "price": 8900,
+     "mrp": 11000,
+     "image": "https://cdn.dmart.in/images/products/LOTHERVEGE200gmMala62xx273211833_3_P.jpg",
+     "category": "Fruits",
+     "group": "fresh"
+    },
+    {
+     "productId": "228007",
+     "name": "Amul Gold Homogenised Standardised Milk",
+     "brand": "Amul",
+     "size": "1 L",
+     "price": 8300,
+     "mrp": 8600,
+     "image": "https://cdn.dmart.in/images/products/JUN130000438xx27JUN22_4_P.jpg",
+     "category": "Milk",
+     "group": "dairy"
+    },
+    {
+     "productId": "137039",
+     "name": "DMart Premia Bajari",
+     "brand": "DMart Premia",
+     "size": "1 kg",
+     "price": 6200,
+     "mrp": 8000,
+     "image": "https://cdn.dmart.in/images/products/SEP110004070xx19SEP23_3_P.jpg",
+     "category": "Grains",
+     "group": "staples"
+    },
+    {
+     "productId": "13684",
+     "name": "Dabur Hommade Coconut Milk",
+     "brand": "Dabur HOMMADE",
+     "size": "200 ml",
+     "price": 7600,
+     "mrp": 8900,
+     "image": "https://cdn.dmart.in/images/products/AUG120000345xx7AUG26vvG_4_P.jpg",
+     "category": "Cooking Pastes",
+     "group": "staples"
+    },
+    {
+     "productId": "690234",
+     "name": "Bambino Vermicelli",
+     "brand": "Bambino",
+     "size": "400 g",
+     "price": 4200,
+     "mrp": 4800,
+     "image": "https://cdn.dmart.in/images/products/MAY120000247XX29MAY26_5_P.jpg",
+     "category": "Vermicelli",
+     "group": "packaged"
+    },
+    {
+     "productId": "72202",
+     "name": "Surf Excel Quick Wash Detergent Powder",
+     "brand": "Surf Excel",
+     "size": "1 kg",
+     "price": 22900,
+     "mrp": 24500,
+     "image": "https://cdn.dmart.in/images/products/DEC150000489xx27DEC24_4_P.jpg",
+     "category": "Detergent Powder",
+     "group": "home"
+    }
+   ]
   }
  ]
 }
