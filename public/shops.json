@@ -7105,6 +7105,105 @@
      "group": "home"
     }
    ]
+  },
+  {
+   "no": 83,
+   "date": "2026-12-18",
+   "store": "DMart Ready",
+   "location": "Mumbai (Andheri)",
+   "pricesAt": "2026-12-17T23:08:16.963Z",
+   "total": 70700,
+   "mrpTotal": 80500,
+   "items": [
+    {
+     "productId": "1762106",
+     "name": "Fresh Custard Apple",
+     "brand": "",
+     "size": "2 N",
+     "price": 7600,
+     "mrp": 9000,
+     "image": "https://cdn.dmart.in/images/products/JUN250000686xx30JUN25vvG2pcs_5_P.jpg",
+     "category": "Fruits",
+     "group": "fresh"
+    },
+    {
+     "productId": "113006",
+     "name": "Amul Garlic & Herbs Buttery Spread",
+     "brand": "Amul",
+     "size": "100 g",
+     "price": 7800,
+     "mrp": 8000,
+     "image": "https://cdn.dmart.in/images/products/MAY130000380xx3MAY24_5_P.jpg",
+     "category": "Butter",
+     "group": "dairy"
+    },
+    {
+     "productId": "694006",
+     "name": "Amul Taaza Toned Milk",
+     "brand": "Amul",
+     "size": "1 L",
+     "price": 7800,
+     "mrp": 8000,
+     "image": "https://cdn.dmart.in/images/products/JUL130000010xx6JUL26vvG1l_5_P.jpg",
+     "category": "Milk",
+     "group": "dairy"
+    },
+    {
+     "productId": "679554",
+     "name": "Taste For Life MP Sihore Wheat + Multigrain Atta",
+     "brand": "Deshpande's Taste for Life",
+     "size": "1 kg",
+     "price": 9600,
+     "mrp": 10600,
+     "image": "https://cdn.dmart.in/images/products/DEC110001413xx9DEC26_5_P.jpg",
+     "category": "Atta",
+     "group": "staples"
+    },
+    {
+     "productId": "15090",
+     "name": "DMart Premia Khas Khas",
+     "brand": "DMart Premia",
+     "size": "50 g",
+     "price": 9000,
+     "mrp": 12400,
+     "image": "https://cdn.dmart.in/images/products/OCT110003287xx7OCT26vvG50gm_5_P.jpg",
+     "category": "Whole Spices",
+     "group": "staples"
+    },
+    {
+     "productId": "1757593",
+     "name": "Gopal Namkeen Bhavnagari Gathiya",
+     "brand": "Gopal",
+     "size": "500 g",
+     "price": 8200,
+     "mrp": 9000,
+     "image": "https://cdn.dmart.in/images/products/JUL120008039xx12JUL25_5_P.jpg",
+     "category": "Namkeens",
+     "group": "packaged"
+    },
+    {
+     "productId": "14354",
+     "name": "Mirinda Orange Soft Drink: 2.25 L",
+     "brand": "Mirinda",
+     "size": "2.25 L",
+     "price": 8000,
+     "mrp": 10000,
+     "image": "https://cdn.dmart.in/images/products/AUG130000098xx24AUG26vvG225l_5_P.jpg",
+     "category": "Soft Drinks",
+     "group": "drinks"
+    },
+    {
+     "productId": "14638",
+     "name": "Sensodyne Fresh Mint Toothpaste",
+     "brand": "Sensodyne",
+     "size": "75 g",
+     "price": 12700,
+     "mrp": 13500,
+     "image": "https://cdn.dmart.in/images/products/JUL140000699xx3JUL25vvG75g_5_P.jpg",
+     "category": "Toothpaste",
+     "group": "personal"
+    }
+   ]
   }
  ]
 }
