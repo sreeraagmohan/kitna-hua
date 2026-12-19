@@ -7204,6 +7204,94 @@
      "group": "personal"
     }
    ]
+  },
+  {
+   "no": 84,
+   "date": "2026-12-19",
+   "store": "DMart Ready",
+   "location": "Mumbai (Andheri)",
+   "pricesAt": "2026-12-19T04:08:41.437Z",
+   "total": 66200,
+   "mrpTotal": 83600,
+   "items": [
+    {
+     "productId": "1674155",
+     "name": "Fresh Grapes Green",
+     "brand": "",
+     "size": "250 g",
+     "price": 7000,
+     "mrp": 9800,
+     "image": "https://cdn.dmart.in/images/products/DEC250000491xx17DEC24_5_P.jpg",
+     "category": "Fruits",
+     "group": "fresh"
+    },
+    {
+     "productId": "747997",
+     "name": "Milky Mist Paneer",
+     "brand": "Milky Mist",
+     "size": "200 g",
+     "price": 8100,
+     "mrp": 14300,
+     "image": "https://cdn.dmart.in/images/products/MAY130001181xx29MAY23_5_P.jpg",
+     "category": "Paneer / Tofu / Soya",
+     "group": "dairy"
+    },
+    {
+     "productId": "1386509",
+     "name": "DMart Premia Rice Atta (Flour)",
+     "brand": "DMart Premia",
+     "size": "500 g",
+     "price": 3100,
+     "mrp": 4000,
+     "image": "https://cdn.dmart.in/images/products/SEP110004177xx27SEP23_4_P.jpg",
+     "category": "Atta",
+     "group": "staples"
+    },
+    {
+     "productId": "14170",
+     "name": "Everest Tikhalal Chilli Powder",
+     "brand": "EVEREST",
+     "size": "200 g",
+     "price": 11300,
+     "mrp": 13600,
+     "image": "https://cdn.dmart.in/images/products/NOV110000769xx9NOV26vvG_4_P.jpg",
+     "category": "Powdered Spices",
+     "group": "staples"
+    },
+    {
+     "productId": "690580",
+     "name": "Patanjali Kachi Ghani Mustard Oil Pouch",
+     "brand": "Patanjali",
+     "size": "910 g",
+     "price": 23700,
+     "mrp": 25500,
+     "image": "https://cdn.dmart.in/images/products/DEC110001519xx18DEC25vvF_4_P.jpg",
+     "category": "Mustard Oil",
+     "group": "staples"
+    },
+    {
+     "productId": "237564",
+     "name": "Sunfeast Dark Fantasy Choco Fills Cookies",
+     "brand": "Sunfeast Dark Fantasy",
+     "size": "69 g",
+     "price": 3200,
+     "mrp": 4000,
+     "image": "https://cdn.dmart.in/images/products/JUL120000059xx21JUL26vvG69g_5_P.jpg",
+     "category": "Cream Biscuits",
+     "group": "packaged"
+    },
+    {
+     "productId": "658896",
+     "name": "Colgate Zig Zag Charcoal Medium Toothbrush",
+     "brand": "Colgate",
+     "size": "4 N",
+     "price": 9800,
+     "mrp": 12400,
+     "image": "https://cdn.dmart.in/images/products/FEB140001556xx20FEB26vvG4n_5_P.jpg",
+     "category": "Toothbrushes",
+     "group": "personal"
+    }
+   ]
   }
  ]
 }
