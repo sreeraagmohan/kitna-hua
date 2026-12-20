@@ -7292,6 +7292,83 @@
      "group": "personal"
     }
    ]
+  },
+  {
+   "no": 85,
+   "date": "2026-12-20",
+   "store": "DMart Ready",
+   "location": "Mumbai (Andheri)",
+   "pricesAt": "2026-12-20T04:08:25.639Z",
+   "total": 77200,
+   "mrpTotal": 122300,
+   "items": [
+    {
+     "productId": "1674114",
+     "name": "Fresh Orange Kinnow (Santra)",
+     "brand": "",
+     "size": "1 kg",
+     "price": 11000,
+     "mrp": 12000,
+     "image": "https://cdn.dmart.in/images/products/DEC250000450xx17DEC24_5_P.jpg",
+     "category": "Fruits",
+     "group": "fresh"
+    },
+    {
+     "productId": "456074",
+     "name": "Mother Dairy Cheese Cubes",
+     "brand": "Mother Dairy",
+     "size": "180 g",
+     "price": 9500,
+     "mrp": 13500,
+     "image": "https://cdn.dmart.in/images/products/OCT130000593xx20OCT26_5_P.jpg",
+     "category": "Cheese",
+     "group": "dairy"
+    },
+    {
+     "productId": "14123",
+     "name": "Dhara Filtered Groundnut Oil Pouch",
+     "brand": "Dhara",
+     "size": "910 g",
+     "price": 21800,
+     "mrp": 25000,
+     "image": "https://cdn.dmart.in/images/products/DEC110000102xx7DEC26vvG910g_5_P.jpg",
+     "category": "Groundnut Oil",
+     "group": "staples"
+    },
+    {
+     "productId": "850777",
+     "name": "Goldiee Turmeric Powder Pouch",
+     "brand": "Goldiee",
+     "size": "500 g",
+     "price": 13200,
+     "mrp": 27900,
+     "image": "https://cdn.dmart.in/images/products/OCT110003094xx16OCT26vvG_5_P.jpg",
+     "category": "Powdered Spices",
+     "group": "staples"
+    },
+    {
+     "productId": "690289",
+     "name": "Bikaji Chowpati Bhelpuri",
+     "brand": "Bikaji",
+     "size": "110 g",
+     "price": 2500,
+     "mrp": 5400,
+     "image": "https://cdn.dmart.in/images/products/SEP120002137xx25SEP23_5_P.jpg",
+     "category": "Namkeens",
+     "group": "packaged"
+    },
+    {
+     "productId": "49052",
+     "name": "Clinic Plus Strong & Thick Shampoo",
+     "brand": "Clinic Plus",
+     "size": "340 ml",
+     "price": 19200,
+     "mrp": 38500,
+     "image": "https://cdn.dmart.in/images/products/JUN140000762xx8JUN26vvF340ml_5_P.jpg",
+     "category": "Hair Shampoos",
+     "group": "personal"
+    }
+   ]
   }
  ]
 }
