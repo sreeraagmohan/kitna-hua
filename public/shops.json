@@ -7369,6 +7369,105 @@
      "group": "personal"
     }
    ]
+  },
+  {
+   "no": 86,
+   "date": "2026-12-21",
+   "store": "DMart Ready",
+   "location": "Mumbai (Andheri)",
+   "pricesAt": "2026-12-21T05:24:44.832Z",
+   "total": 56700,
+   "mrpTotal": 72800,
+   "items": [
+    {
+     "productId": "174502",
+     "name": "Fresh Potato (Aloo)",
+     "brand": "",
+     "size": "1 kg",
+     "price": 3200,
+     "mrp": 4000,
+     "image": "https://cdn.dmart.in/images/products/JUN250000001xx28JUN22_5_P.jpg",
+     "category": "Vegetables",
+     "group": "fresh"
+    },
+    {
+     "productId": "113018",
+     "name": "Nutralite Fat Spread UKE",
+     "brand": "Nutralite",
+     "size": "500 g",
+     "price": 23200,
+     "mrp": 31000,
+     "image": "https://cdn.dmart.in/images/products/KMrgrnuke500gNTLT2024xx070621_5_P.jpg",
+     "category": "Butter",
+     "group": "dairy"
+    },
+    {
+     "productId": "14331",
+     "name": "Amul Masti Spiced Buttermilk",
+     "brand": "Amul",
+     "size": "180 ml",
+     "price": 1400,
+     "mrp": 1500,
+     "image": "https://cdn.dmart.in/images/products/JUN130000002xx224JUN26_5_P.jpg",
+     "category": "Buttermilk",
+     "group": "dairy"
+    },
+    {
+     "productId": "14061",
+     "name": "Satyam Lapsi Medium",
+     "brand": "Satyam",
+     "size": "500 g",
+     "price": 3400,
+     "mrp": 4200,
+     "image": "https://cdn.dmart.in/images/products/IRava500gmSTYM3552xx280521_4_P.jpg",
+     "category": "Grains",
+     "group": "staples"
+    },
+    {
+     "productId": "1388574",
+     "name": "DMart Premia Moong Dal",
+     "brand": "DMart Premia",
+     "size": "1 kg",
+     "price": 15800,
+     "mrp": 20400,
+     "image": "https://cdn.dmart.in/images/products/OCT110004117xx02OCT26vvG1kg_5_P.jpg",
+     "category": "Moong Dal",
+     "group": "staples"
+    },
+    {
+     "productId": "96537",
+     "name": "Maggi Pazzta Cheesy Tomato Twist Pasta with Seasoning: 68.5 g",
+     "brand": "Maggi",
+     "size": "68.5 g",
+     "price": 3300,
+     "mrp": 3500,
+     "image": "https://cdn.dmart.in/images/products/NOV120000654xx26NOV26vvG_5_P.jpg",
+     "category": "Pasta",
+     "group": "packaged"
+    },
+    {
+     "productId": "268552",
+     "name": "Paper Boat Chikki - 6x16 g",
+     "brand": "Paper Boat",
+     "size": "96 g",
+     "price": 2900,
+     "mrp": 4200,
+     "image": "https://cdn.dmart.in/images/products/MAY120001079xx20MAY26vvG96g_5_P.jpg",
+     "category": "Chikkis",
+     "group": "packaged"
+    },
+    {
+     "productId": "14240",
+     "name": "Coca Cola",
+     "brand": "Coca Cola",
+     "size": "750 ml",
+     "price": 3500,
+     "mrp": 4000,
+     "image": "https://cdn.dmart.in/images/products/LSFTDRINKS750mlCoca46xx24721_4_P.jpg",
+     "category": "Soft Drinks",
+     "group": "drinks"
+    }
+   ]
   }
  ]
 }
