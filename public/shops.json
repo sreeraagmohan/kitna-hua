@@ -7468,6 +7468,94 @@
      "group": "drinks"
     }
    ]
+  },
+  {
+   "no": 87,
+   "date": "2026-12-22",
+   "store": "DMart Ready",
+   "location": "Mumbai (Andheri)",
+   "pricesAt": "2026-12-21T18:08:16.183Z",
+   "total": 75100,
+   "mrpTotal": 94900,
+   "items": [
+    {
+     "productId": "1674056",
+     "name": "Fresh Green Peas Peeled (Matar)",
+     "brand": "",
+     "size": "200 g",
+     "price": 3200,
+     "mrp": 4000,
+     "image": "https://cdn.dmart.in/images/products/NOV250000391xx26NOV26vvG200g_5_P.jpg",
+     "category": "Vegetables",
+     "group": "fresh"
+    },
+    {
+     "productId": "14337",
+     "name": "Amul Taaza Toned Milk",
+     "brand": "Amul",
+     "size": "200 ml",
+     "price": 1800,
+     "mrp": 1800,
+     "image": "https://cdn.dmart.in/images/products/MAY130000352xx3MAY24_5_P.jpg",
+     "category": "Milk",
+     "group": "dairy"
+    },
+    {
+     "productId": "137002",
+     "name": "DMart Premia Mix Dal",
+     "brand": "DMart Premia",
+     "size": "500 g",
+     "price": 8200,
+     "mrp": 11100,
+     "image": "https://cdn.dmart.in/images/products/OCT110004111xx7OCT26vvG500g_5_P.jpg",
+     "category": "Mix Dal",
+     "group": "staples"
+    },
+    {
+     "productId": "14139",
+     "name": "Dhara Refined Sunflower Oil",
+     "brand": "Dhara",
+     "size": "910 g",
+     "price": 18100,
+     "mrp": 23500,
+     "image": "https://cdn.dmart.in/images/products/DEC110000111xx2DEC26vvG910g_5_P.jpg",
+     "category": "Sunflower Oil",
+     "group": "staples"
+    },
+    {
+     "productId": "15200",
+     "name": "DMart Premia Masala Elaichi",
+     "brand": "DMart Premia",
+     "size": "50 g",
+     "price": 17500,
+     "mrp": 23000,
+     "image": "https://cdn.dmart.in/images/products/OCT110001196xx7OCT26vvG50g_5_P.jpg",
+     "category": "Whole Spices",
+     "group": "staples"
+    },
+    {
+     "productId": "113041",
+     "name": "Cadbury Dairy Milk Silk Fruit and Nut Chocolate Bar",
+     "brand": "Cadbury Dairy Milk Silk",
+     "size": "129 g",
+     "price": 18700,
+     "mrp": 21500,
+     "image": "https://cdn.dmart.in/images/products/APR120000696xx24APR25_5_P.jpg",
+     "category": "Chocolates",
+     "group": "packaged"
+    },
+    {
+     "productId": "14356",
+     "name": "Pepsi Soft Drink",
+     "brand": "Pepsi",
+     "size": "2.25 L",
+     "price": 7600,
+     "mrp": 10000,
+     "image": "https://cdn.dmart.in/images/products/MAY130000128xx10MAY24_4_P.jpg",
+     "category": "Soft Drinks",
+     "group": "drinks"
+    }
+   ]
   }
  ]
 }
