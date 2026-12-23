@@ -7556,6 +7556,94 @@
      "group": "drinks"
     }
    ]
+  },
+  {
+   "no": 88,
+   "date": "2026-12-23",
+   "store": "DMart Ready",
+   "location": "Mumbai (Andheri)",
+   "pricesAt": "2026-12-22T11:08:42.470Z",
+   "total": 164500,
+   "mrpTotal": 214100,
+   "items": [
+    {
+     "productId": "1674106",
+     "name": "Fresh Strawberry (Approx. 180-200 g)",
+     "brand": "",
+     "size": "1 U",
+     "price": 23900,
+     "mrp": 30000,
+     "image": "https://cdn.dmart.in/images/products/DEC250000442xx17DEC24_5_P.jpg",
+     "category": "Fruits",
+     "group": "fresh"
+    },
+    {
+     "productId": "237549",
+     "name": "Fresh Green Peas (Matar)",
+     "brand": "",
+     "size": "500 g",
+     "price": 3600,
+     "mrp": 5000,
+     "image": "https://cdn.dmart.in/images/products/KOTHERVEGETABLE500GM10XX160218_3_P.jpg",
+     "category": "Vegetables",
+     "group": "fresh"
+    },
+    {
+     "productId": "1579622",
+     "name": "Amul A+ Cheese Slices",
+     "brand": "Amul",
+     "size": "400 g",
+     "price": 20200,
+     "mrp": 40000,
+     "image": "https://cdn.dmart.in/images/products/MAY130002282xx27MAY24_5_P.jpg",
+     "category": "Cheese",
+     "group": "dairy"
+    },
+    {
+     "productId": "146005",
+     "name": "DMart Premia Wada Kolam Rice",
+     "brand": "DMart Premia",
+     "size": "1 kg",
+     "price": 11000,
+     "mrp": 14100,
+     "image": "https://cdn.dmart.in/images/products/OCT110004154xx8OCT26vvG1kg_5_P.jpg",
+     "category": "Kolam Rice",
+     "group": "staples"
+    },
+    {
+     "productId": "14070",
+     "name": "India Gate Basmati Rice - Mini Mogra-II - Kanki (Broken)",
+     "brand": "India Gate",
+     "size": "10 kg",
+     "price": 55400,
+     "mrp": 65000,
+     "image": "https://cdn.dmart.in/images/products/Oct110000329xx23Oct25vvG10kg_5_P.jpg",
+     "category": "Basmati Rice",
+     "group": "staples"
+    },
+    {
+     "productId": "13852",
+     "name": "Sunfeast Yippee Magic Masala Noodles",
+     "brand": "Sunfeast Yippee",
+     "size": "408 g",
+     "price": 8100,
+     "mrp": 9000,
+     "image": "https://cdn.dmart.in/images/products/MAR120001360xx5MAR26vvG_4_P.jpg",
+     "category": "Instant Noodles",
+     "group": "packaged"
+    },
+    {
+     "productId": "1931083",
+     "name": "Rin Matic Bight Lock Technology Top Load Liquid Detergent",
+     "brand": "Rin",
+     "size": "4 kg",
+     "price": 42300,
+     "mrp": 51000,
+     "image": "https://cdn.dmart.in/images/products/JUN150012193xx3JUN26vvG_5_P.jpg",
+     "category": "Liquid Detergent",
+     "group": "home"
+    }
+   ]
   }
  ]
 }
