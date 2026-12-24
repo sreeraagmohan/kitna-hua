@@ -7644,6 +7644,83 @@
      "group": "home"
     }
    ]
+  },
+  {
+   "no": 89,
+   "date": "2026-12-24",
+   "store": "DMart Ready",
+   "location": "Mumbai (Andheri)",
+   "pricesAt": "2026-12-23T19:08:16.962Z",
+   "total": 62800,
+   "mrpTotal": 87500,
+   "items": [
+    {
+     "productId": "1840573",
+     "name": "Fresh Black Grapes",
+     "brand": "0",
+     "size": "250 g",
+     "price": 9900,
+     "mrp": 12000,
+     "image": "https://cdn.dmart.in/images/products/NOV250000836xx21NOV25vvG250g_5_P.jpg",
+     "category": "Fruits",
+     "group": "fresh"
+    },
+    {
+     "productId": "748002",
+     "name": "Milky Mist Curd",
+     "brand": "Milky Mist",
+     "size": "1 kg",
+     "price": 10500,
+     "mrp": 14500,
+     "image": "https://cdn.dmart.in/images/products/SEP130001191xx24SEP26vvG_5_P.jpg",
+     "category": "Curd",
+     "group": "dairy"
+    },
+    {
+     "productId": "14058",
+     "name": "Blue Bird Corn Flour",
+     "brand": "Blue Bird",
+     "size": "500 g",
+     "price": 6000,
+     "mrp": 9000,
+     "image": "https://cdn.dmart.in/images/products/FEB110000191xx22FEB22_5_P.jpg",
+     "category": "Other Flours",
+     "group": "staples"
+    },
+    {
+     "productId": "720002",
+     "name": "Tata Sampann Fine Besan",
+     "brand": "Tata Sampann",
+     "size": "1 kg",
+     "price": 12400,
+     "mrp": 17500,
+     "image": "https://cdn.dmart.in/images/products/DEC110002286xx11DEC24_5_P.jpg",
+     "category": "Besan",
+     "group": "staples"
+    },
+    {
+     "productId": "113036",
+     "name": "Cadbury Dairy Milk Chocolate Bar",
+     "brand": "Cadbury Dairy Milk",
+     "size": "18 g",
+     "price": 1800,
+     "mrp": 2000,
+     "image": "https://cdn.dmart.in/images/products/OCT120000684xx14OCT26vvG_5_P.jpg",
+     "category": "Chocolates",
+     "group": "packaged"
+    },
+    {
+     "productId": "15055",
+     "name": "Reflect Concentrated Gel Dishwash Liquid Refill (Pouch)",
+     "brand": "Reflect",
+     "size": "2 L",
+     "price": 22200,
+     "mrp": 32500,
+     "image": "https://cdn.dmart.in/images/products/JUL150005446xx18JUL23_4_P.jpg",
+     "category": "Dishwash Liquids",
+     "group": "home"
+    }
+   ]
   }
  ]
 }
