@@ -7721,6 +7721,105 @@
      "group": "home"
     }
    ]
+  },
+  {
+   "no": 90,
+   "date": "2026-12-25",
+   "store": "DMart Ready",
+   "location": "Mumbai (Andheri)",
+   "pricesAt": "2026-12-24T08:14:28.000Z",
+   "total": 131200,
+   "mrpTotal": 154200,
+   "items": [
+    {
+     "productId": "367652",
+     "name": "Fresh Muskmelon (Kharbooja)  (Approx. 0.7 - 1 kg)",
+     "brand": "",
+     "size": "1 U",
+     "price": 5600,
+     "mrp": 7000,
+     "image": "https://cdn.dmart.in/images/products/KFRESHFRUIT1pcs20xx230920_3_P.jpg",
+     "category": "Fruits",
+     "group": "fresh"
+    },
+    {
+     "productId": "14335",
+     "name": "Amul Fresh Cream",
+     "brand": "Amul",
+     "size": "1 L",
+     "price": 23900,
+     "mrp": 25000,
+     "image": "https://cdn.dmart.in/images/products/OCT130000024xx27OCT26vvG_5_P.jpg",
+     "category": "Cream & Milk Powder",
+     "group": "dairy"
+    },
+    {
+     "productId": "45598",
+     "name": "Satyam Moong Dal",
+     "brand": "Satyam",
+     "size": "500 g",
+     "price": 12800,
+     "mrp": 13600,
+     "image": "https://cdn.dmart.in/images/products/JUL110000607xx4JUL26vvG500g_5_P.jpg",
+     "category": "Moong Dal",
+     "group": "staples"
+    },
+    {
+     "productId": "617013",
+     "name": "Taste For Life MP Sihore Chapati Fine Wheat Atta",
+     "brand": "Deshpande's Taste for Life",
+     "size": "1 kg",
+     "price": 9500,
+     "mrp": 10300,
+     "image": "https://cdn.dmart.in/images/products/DEC110001326xx9DEC26_5_P.jpg",
+     "category": "Atta",
+     "group": "staples"
+    },
+    {
+     "productId": "15162",
+     "name": "DMart Premia Rai Small",
+     "brand": "DMart Premia",
+     "size": "500 g",
+     "price": 8100,
+     "mrp": 10900,
+     "image": "https://cdn.dmart.in/images/products/OCT110000464xx7OCT26vvG500g_4_P.jpg",
+     "category": "Whole Spices",
+     "group": "staples"
+    },
+    {
+     "productId": "96528",
+     "name": "Royal Maska Khari",
+     "brand": "Royal",
+     "size": "200 g",
+     "price": 5500,
+     "mrp": 6500,
+     "image": "https://cdn.dmart.in/images/products/DEC120000625xx21DEC26_5_P.jpg",
+     "category": "Khari & Toasts",
+     "group": "packaged"
+    },
+    {
+     "productId": "919510",
+     "name": "Home Chef Roasted Vermicelli",
+     "brand": "Home Chef",
+     "size": "850 g",
+     "price": 6900,
+     "mrp": 11000,
+     "image": "https://cdn.dmart.in/images/products/MAY120005124xx31MAY23_4_P.jpg",
+     "category": "Vermicelli",
+     "group": "packaged"
+    },
+    {
+     "productId": "1595215",
+     "name": "Sleepy Owl French Vanilla Premium Instant Coffee",
+     "brand": "Sleepy Owl",
+     "size": "100 g",
+     "price": 58900,
+     "mrp": 69900,
+     "image": "https://cdn.dmart.in/images/products/FEB130002301xx28FEB25_4_P.jpg",
+     "category": "Coffee",
+     "group": "drinks"
+    }
+   ]
   }
  ]
 }
