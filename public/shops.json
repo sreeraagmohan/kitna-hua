@@ -7820,6 +7820,94 @@
      "group": "drinks"
     }
    ]
+  },
+  {
+   "no": 91,
+   "date": "2026-12-26",
+   "store": "DMart Ready",
+   "location": "Mumbai (Andheri)",
+   "pricesAt": "2026-12-26T04:08:05.320Z",
+   "total": 166000,
+   "mrpTotal": 204600,
+   "items": [
+    {
+     "productId": "367621",
+     "name": "Broad Beans (Papadi)",
+     "brand": "",
+     "size": "250 g",
+     "price": 2100,
+     "mrp": 2800,
+     "image": "https://cdn.dmart.in/images/products/KVEGETABLES250gm14XX211018_5_P.jpg",
+     "category": "Vegetables",
+     "group": "fresh"
+    },
+    {
+     "productId": "113008",
+     "name": "Amul Cheese Block",
+     "brand": "Amul",
+     "size": "1 kg",
+     "price": 55000,
+     "mrp": 58500,
+     "image": "https://cdn.dmart.in/images/products/MAY130000390xx3MAY24_5_P.jpg",
+     "category": "Cheese",
+     "group": "dairy"
+    },
+    {
+     "productId": "72187",
+     "name": "RRO Til Dil Premium Til Oil Bottle",
+     "brand": "RRO",
+     "size": "917 g",
+     "price": 32400,
+     "mrp": 36000,
+     "image": "https://cdn.dmart.in/images/products/NOV110000731xx4NOV25vvG917g_5_P.jpg",
+     "category": "Other Oils",
+     "group": "staples"
+    },
+    {
+     "productId": "14072",
+     "name": "India Gate Pure Basmati Rice Feast Rozzana",
+     "brand": "India Gate",
+     "size": "5 kg",
+     "price": 46500,
+     "mrp": 73000,
+     "image": "https://cdn.dmart.in/images/products/DEC110000343xx2DEC26vvG5kg_5_P.jpg",
+     "category": "Basmati Rice",
+     "group": "staples"
+    },
+    {
+     "productId": "113032",
+     "name": "Cadbury 5 Star Mini Chocolatey Treat Bars",
+     "brand": "Cadbury 5 Star",
+     "size": "133.5 g",
+     "price": 10400,
+     "mrp": 13300,
+     "image": "https://cdn.dmart.in/images/products/JUL120000694xx13JUL26vvG166.6g_5_P.jpg",
+     "category": "Chocolates",
+     "group": "packaged"
+    },
+    {
+     "productId": "13625",
+     "name": "Quaker Oats",
+     "brand": "Quaker",
+     "size": "400 g",
+     "price": 8000,
+     "mrp": 8600,
+     "image": "https://cdn.dmart.in/images/products/AUG120000674xx31AUG26vvF400g_5_P.jpg",
+     "category": "Oats",
+     "group": "packaged"
+    },
+    {
+     "productId": "14247",
+     "name": "Nescafe© Classic Coffee Jar",
+     "brand": "Nescafe",
+     "size": "24 g",
+     "price": 11600,
+     "mrp": 12400,
+     "image": "https://cdn.dmart.in/images/products/NOV130000032xx4NOV26vvG_5_P.jpg",
+     "category": "Coffee",
+     "group": "drinks"
+    }
+   ]
   }
  ]
 }
