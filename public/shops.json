@@ -7908,6 +7908,94 @@
      "group": "drinks"
     }
    ]
+  },
+  {
+   "no": 92,
+   "date": "2026-12-27",
+   "store": "DMart Ready",
+   "location": "Mumbai (Andheri)",
+   "pricesAt": "2026-12-27T04:29:55.553Z",
+   "total": 97100,
+   "mrpTotal": 150400,
+   "items": [
+    {
+     "productId": "1674063",
+     "name": "Fresh Pear Green Imported (Nashpati)",
+     "brand": "",
+     "size": "4 N",
+     "price": 25900,
+     "mrp": 29900,
+     "image": "https://cdn.dmart.in/images/products/JUN250000398xx25JUN25_5_P.jpg",
+     "category": "Fruits",
+     "group": "fresh"
+    },
+    {
+     "productId": "237503",
+     "name": "Gowardhan Cheese Slice - 28 Slices",
+     "brand": "Gowardhan",
+     "size": "476 g",
+     "price": 25000,
+     "mrp": 50000,
+     "image": "https://cdn.dmart.in/images/products/JUN130000445xx30JUN26_4_P.jpg",
+     "category": "Cheese",
+     "group": "dairy"
+    },
+    {
+     "productId": "14146",
+     "name": "Dalda Vanaspati",
+     "brand": "Dalda",
+     "size": "420  g",
+     "price": 8300,
+     "mrp": 11500,
+     "image": "https://cdn.dmart.in/images/products/MAY110000757xx31MAY26vvF420g_4_P.jpg",
+     "category": "Vanaspati",
+     "group": "staples"
+    },
+    {
+     "productId": "1867053",
+     "name": "Paawak Jaggery Mini Cubes",
+     "brand": "Paawak",
+     "size": "1 kg",
+     "price": 10600,
+     "mrp": 21000,
+     "image": "https://cdn.dmart.in/images/products/JAN110005458xx14JAN26vvG1kg_5_P.jpg",
+     "category": "Jaggery",
+     "group": "staples"
+    },
+    {
+     "productId": "1990037",
+     "name": "Master Chow Dark Soya Sauce",
+     "brand": "Masterchow",
+     "size": "210 g",
+     "price": 4500,
+     "mrp": 6000,
+     "image": "https://cdn.dmart.in/images/products/SEP120009490xx28SEP26vvG210g_5_P.jpg",
+     "category": "Sauce",
+     "group": "packaged"
+    },
+    {
+     "productId": "15041",
+     "name": "Harpic Bathroom Cleaner Liquid Floral",
+     "brand": "Harpic",
+     "size": "500 ml",
+     "price": 11200,
+     "mrp": 12000,
+     "image": "https://cdn.dmart.in/images/products/JUN150000360xx9JUN26vvG_5_P.jpg",
+     "category": "Bathroom Cleaners",
+     "group": "home"
+    },
+    {
+     "productId": "1375004",
+     "name": "Chandan Sparsh Gold Soap",
+     "brand": "Chandan Sparsh",
+     "size": "3x150 g",
+     "price": 11600,
+     "mrp": 20000,
+     "image": "https://cdn.dmart.in/images/products/DEC140005167xx8DEC26_5_P.jpg",
+     "category": "Bath Soaps & Bars",
+     "group": "personal"
+    }
+   ]
   }
  ]
 }
