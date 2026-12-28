@@ -7996,6 +7996,94 @@
      "group": "personal"
     }
    ]
+  },
+  {
+   "no": 93,
+   "date": "2026-12-28",
+   "store": "DMart Ready",
+   "location": "Mumbai (Andheri)",
+   "pricesAt": "2026-12-27T18:39:12.574Z",
+   "total": 170200,
+   "mrpTotal": 238400,
+   "items": [
+    {
+     "productId": "1730441",
+     "name": "Fresh Mango Totapuri",
+     "brand": "",
+     "size": "1 U",
+     "price": 9900,
+     "mrp": 12000,
+     "image": "https://cdn.dmart.in/images/products/APR250000632xx15APR25_5_P.jpg",
+     "category": "Fruits",
+     "group": "fresh"
+    },
+    {
+     "productId": "113005",
+     "name": "Amul Cheese Slices",
+     "brand": "Amul",
+     "size": "750 g",
+     "price": 44900,
+     "mrp": 46000,
+     "image": "https://cdn.dmart.in/images/products/OCT130000386xx16OCT26_5_P.jpg",
+     "category": "Cheese",
+     "group": "dairy"
+    },
+    {
+     "productId": "15137",
+     "name": "DMart Premia Badishep",
+     "brand": "DMart Premia",
+     "size": "500 g",
+     "price": 22000,
+     "mrp": 30300,
+     "image": "https://cdn.dmart.in/images/products/OCT110000451xx7OCT26vvG500g_5_P.jpg",
+     "category": "Whole Spices",
+     "group": "staples"
+    },
+    {
+     "productId": "14182",
+     "name": "Vandevi Hing 2001 Powder",
+     "brand": "Vandevi",
+     "size": "50 g",
+     "price": 6600,
+     "mrp": 11000,
+     "image": "https://cdn.dmart.in/images/products/JAN110001419xx22JAN22_5_P.jpg",
+     "category": "Powdered Spices",
+     "group": "staples"
+    },
+    {
+     "productId": "1809596",
+     "name": "Galaxy Fusions Dark Chocolate With 70% Cocoa",
+     "brand": "Galaxy",
+     "size": "110 g",
+     "price": 25800,
+     "mrp": 27500,
+     "image": "https://cdn.dmart.in/images/products/SEP120008380xx27SEP25_4_P.jpg",
+     "category": "Dark Chocolates",
+     "group": "packaged"
+    },
+    {
+     "productId": "1937028",
+     "name": "Levista Instant Premium Coffee",
+     "brand": "Levista",
+     "size": "50 g",
+     "price": 12700,
+     "mrp": 15000,
+     "image": "https://cdn.dmart.in/images/products/AUG130002864xx27AUG26vvG_5_P.jpg",
+     "category": "Coffee",
+     "group": "drinks"
+    },
+    {
+     "productId": "14416",
+     "name": "TRESemme Keratin Smooth Shampoo",
+     "brand": "Tresemme",
+     "size": "580 ml",
+     "price": 48300,
+     "mrp": 96600,
+     "image": "https://cdn.dmart.in/images/products/JUL140000344xx11JUL24_5_P.jpg",
+     "category": "Hair Shampoos",
+     "group": "personal"
+    }
+   ]
   }
  ]
 }
