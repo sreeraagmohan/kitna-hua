@@ -8084,6 +8084,94 @@
      "group": "personal"
     }
    ]
+  },
+  {
+   "no": 94,
+   "date": "2026-12-29",
+   "store": "DMart Ready",
+   "location": "Mumbai (Andheri)",
+   "pricesAt": "2026-12-28T20:31:19.531Z",
+   "total": 117400,
+   "mrpTotal": 156600,
+   "items": [
+    {
+     "productId": "367690",
+     "name": "Sweet Potato (Ratala)",
+     "brand": "",
+     "size": "500 g",
+     "price": 4200,
+     "mrp": 5800,
+     "image": "https://cdn.dmart.in/images/products/KVEGETABLES500gm4xx230920_3_P.jpg",
+     "category": "Vegetables",
+     "group": "fresh"
+    },
+    {
+     "productId": "174504",
+     "name": "Gowardhan Paneer Classic Block",
+     "brand": "Gowardhan",
+     "size": "500 g",
+     "price": 20700,
+     "mrp": 27000,
+     "image": "https://cdn.dmart.in/images/products/AUG130000428xx17AUG26vvG_5_P.jpg",
+     "category": "Paneer / Tofu / Soya",
+     "group": "dairy"
+    },
+    {
+     "productId": "720003",
+     "name": "Tata Sampann Turmeric Powder",
+     "brand": "Tata Sampann",
+     "size": "200 g",
+     "price": 6500,
+     "mrp": 9800,
+     "image": "https://cdn.dmart.in/images/products/DEC110002287xx21DEC26vvG200g_5_P.jpg",
+     "category": "Powdered Spices",
+     "group": "staples"
+    },
+    {
+     "productId": "14110",
+     "name": "Fortune Sunlite Refined Sunflower Oil",
+     "brand": "Fortune",
+     "size": "800 g",
+     "price": 18200,
+     "mrp": 23000,
+     "image": "https://cdn.dmart.in/images/products/MAR110000125xx26MAR25_4_P.jpg",
+     "category": "Sunflower Oil",
+     "group": "staples"
+    },
+    {
+     "productId": "1686052",
+     "name": "DMart Premia Kashmiri ChillI Powder",
+     "brand": "DMart Premia",
+     "size": "200 g",
+     "price": 16400,
+     "mrp": 23000,
+     "image": "https://cdn.dmart.in/images/products/OCT110004785xx08OCT26vvG200g_5_P.jpg",
+     "category": "Chilli Powder",
+     "group": "staples"
+    },
+    {
+     "productId": "1963573",
+     "name": "Yoga Bar High Protein Fruits - Nuts & Seeds Oats",
+     "brand": "Yoga Bar",
+     "size": "1 kg",
+     "price": 34900,
+     "mrp": 49000,
+     "image": "https://cdn.dmart.in/images/products/AUG120009338xx4AUG26vvG_5_P.jpg",
+     "category": "Oats",
+     "group": "packaged"
+    },
+    {
+     "productId": "715104",
+     "name": "Harpic Flushmatic Toilet Cleaner Marine",
+     "brand": "Harpic",
+     "size": "100 g",
+     "price": 16500,
+     "mrp": 19000,
+     "image": "https://cdn.dmart.in/images/products/NOV150000331xx18NOV26vvG100g_5_P.jpg",
+     "category": "Toilet Cleaners",
+     "group": "home"
+    }
+   ]
   }
  ]
 }
