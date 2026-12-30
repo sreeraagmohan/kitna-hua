@@ -8172,6 +8172,94 @@
      "group": "home"
     }
    ]
+  },
+  {
+   "no": 95,
+   "date": "2026-12-30",
+   "store": "DMart Ready",
+   "location": "Mumbai (Andheri)",
+   "pricesAt": "2026-12-29T21:36:49.092Z",
+   "total": 140400,
+   "mrpTotal": 167200,
+   "items": [
+    {
+     "productId": "1709034",
+     "name": "Fresh Cape Gooseberry",
+     "brand": "Zetva",
+     "size": "100 g",
+     "price": 8500,
+     "mrp": 10000,
+     "image": "https://cdn.dmart.in/images/products/MAR250000604xx4MAR25_5_P.jpg",
+     "category": "Fruits",
+     "group": "fresh"
+    },
+    {
+     "productId": "864132",
+     "name": "Amul Diced Blend Cheese",
+     "brand": "Amul",
+     "size": "1 kg",
+     "price": 54500,
+     "mrp": 58000,
+     "image": "https://cdn.dmart.in/images/products/JUL130001412xx6JUL26vvG1kg_5_P.jpg",
+     "category": "Cheese",
+     "group": "dairy"
+    },
+    {
+     "productId": "456027",
+     "name": "Prabhat Malai Paneer",
+     "brand": "Prabhat",
+     "size": "200 g",
+     "price": 7500,
+     "mrp": 10400,
+     "image": "https://cdn.dmart.in/images/products/NOV130000582xx9NOV26vvG200g_5_P.jpg",
+     "category": "Paneer / Tofu / Soya",
+     "group": "dairy"
+    },
+    {
+     "productId": "1697523",
+     "name": "DMart Swaad Moong Dal",
+     "brand": "DMart Swaad",
+     "size": "1 kg",
+     "price": 13500,
+     "mrp": 18400,
+     "image": "https://cdn.dmart.in/images/products/FEB110004836xx14FEB25_5_P.jpg",
+     "category": "Moong Dal",
+     "group": "staples"
+    },
+    {
+     "productId": "49049",
+     "name": "LG Hing",
+     "brand": "LG",
+     "size": "200 g",
+     "price": 31300,
+     "mrp": 37500,
+     "image": "https://cdn.dmart.in/images/products/KPMasala200gmLGHI1100XX243211737_5_P.jpg",
+     "category": "Powdered Spices",
+     "group": "staples"
+    },
+    {
+     "productId": "13511",
+     "name": "Britannia Good Day Cashew Cookies",
+     "brand": "Britannia Good Day",
+     "size": "526 g",
+     "price": 8200,
+     "mrp": 13000,
+     "image": "https://cdn.dmart.in/images/products/MAR120000521xx11MAR26vvG_5_P.jpg",
+     "category": "Cookies",
+     "group": "packaged"
+    },
+    {
+     "productId": "1855711",
+     "name": "Pluckk Cold Pressed Juice Mixed Berries",
+     "brand": "Pluckk",
+     "size": "250 ml",
+     "price": 16900,
+     "mrp": 19900,
+     "image": "https://cdn.dmart.in/images/products/DEC130002746xx21DEC25vvG250ml_4_P.jpg",
+     "category": "Juices",
+     "group": "drinks"
+    }
+   ]
   }
  ]
 }
