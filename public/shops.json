@@ -8260,6 +8260,83 @@
      "group": "drinks"
     }
    ]
+  },
+  {
+   "no": 96,
+   "date": "2026-12-31",
+   "store": "DMart Ready",
+   "location": "Mumbai (Andheri)",
+   "pricesAt": "2026-12-31T00:33:05.097Z",
+   "total": 99400,
+   "mrpTotal": 116800,
+   "items": [
+    {
+     "productId": "1654060",
+     "name": "Fresh Red Cabbage (Patta Gobi)  (Approx. 400-550 g)",
+     "brand": "Nutrifresh",
+     "size": "1 U",
+     "price": 3900,
+     "mrp": 4000,
+     "image": "https://cdn.dmart.in/images/products/NOV250000341xx25NOV26_5_P.jpg",
+     "category": "Exotic Vegetables",
+     "group": "fresh"
+    },
+    {
+     "productId": "14333",
+     "name": "Amul Mithai Mate Tin Sweetened Condensed Milk",
+     "brand": "Amul",
+     "size": "200 g",
+     "price": 6400,
+     "mrp": 6800,
+     "image": "https://cdn.dmart.in/images/products/MAR130000944xx20MAR26vvG200g_5_P.jpg",
+     "category": "Condensed Milk",
+     "group": "dairy"
+    },
+    {
+     "productId": "14213",
+     "name": "Saffola Gold Multi-Source Edible Oil",
+     "brand": "Saffola",
+     "size": "2.73 kg",
+     "price": 59900,
+     "mrp": 66000,
+     "image": "https://cdn.dmart.in/images/products/DEC110003468xx21DEC26_5_P.jpg",
+     "category": "Blended Oil",
+     "group": "staples"
+    },
+    {
+     "productId": "14082",
+     "name": "Sugar Free Gold Powder",
+     "brand": "Sugar Free",
+     "size": "100 g",
+     "price": 14000,
+     "mrp": 15400,
+     "image": "https://cdn.dmart.in/images/products/NOV110000388xx3NOV26vvG100g_5_P.jpg",
+     "category": "Sugar Substitutes",
+     "group": "staples"
+    },
+    {
+     "productId": "1559571",
+     "name": "Del Monte Sweet & Spicy Tomato Ketchup",
+     "brand": "Del Monte",
+     "size": "850 g",
+     "price": 6300,
+     "mrp": 12600,
+     "image": "https://cdn.dmart.in/images/products/APR120007059xx23APR24_5_P.jpg",
+     "category": "Ketchup",
+     "group": "packaged"
+    },
+    {
+     "productId": "739899",
+     "name": "Scotch Brite Silver Spark Scrub Pads",
+     "brand": "Scotch Brite",
+     "size": "6 N",
+     "price": 8900,
+     "mrp": 12000,
+     "image": "https://cdn.dmart.in/images/products/NOV150002417xx13NOV26vvG6u_5_P.jpg",
+     "category": "Sponges & Scrubs",
+     "group": "home"
+    }
+   ]
   }
  ]
 }
