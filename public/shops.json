@@ -8337,6 +8337,105 @@
      "group": "home"
     }
    ]
+  },
+  {
+   "no": 97,
+   "date": "2027-01-01",
+   "store": "DMart Ready",
+   "location": "Mumbai (Andheri)",
+   "pricesAt": "2027-01-01T02:38:49.781Z",
+   "total": 126400,
+   "mrpTotal": 166800,
+   "items": [
+    {
+     "productId": "367651",
+     "name": "Fresh Watermelon Medium (Tarbooj)  (Approx. 2.5 - 3 kg)",
+     "brand": "",
+     "size": "1 U",
+     "price": 8500,
+     "mrp": 12500,
+     "image": "https://cdn.dmart.in/images/products/KFRESHFRUIT1pcs18XX281018_5_P.jpg",
+     "category": "Fruits",
+     "group": "fresh"
+    },
+    {
+     "productId": "14344",
+     "name": "Nestle Everyday Dairy Whitener",
+     "brand": "Nestle Everyday",
+     "size": "400 g",
+     "price": 23900,
+     "mrp": 25500,
+     "image": "https://cdn.dmart.in/images/products/NOV130000012xx6NOV26vvG400g_5_P.jpg",
+     "category": "Cream & Milk Powder",
+     "group": "dairy"
+    },
+    {
+     "productId": "113019",
+     "name": "Britannia Cheese Slices",
+     "brand": "Britannia",
+     "size": "400 g",
+     "price": 24000,
+     "mrp": 48000,
+     "image": "https://cdn.dmart.in/images/products/JUN130000393xx16JUN26vvG_5_P.jpg",
+     "category": "Cheese",
+     "group": "dairy"
+    },
+    {
+     "productId": "895074",
+     "name": "Epigamia Milkshake Strawberry",
+     "brand": "Epigamia",
+     "size": "180 ml",
+     "price": 2000,
+     "mrp": 4000,
+     "image": "https://cdn.dmart.in/images/products/FEB130001688xx20FEB23_5_P.jpg",
+     "category": "Milk",
+     "group": "dairy"
+    },
+    {
+     "productId": "15121",
+     "name": "DMart Premia Kashmiri Chilli Powder",
+     "brand": "DMart Premia",
+     "size": "100 g",
+     "price": 8300,
+     "mrp": 11800,
+     "image": "https://cdn.dmart.in/images/products/OCT110000214xx7OCT26vv100g_5_P.jpg",
+     "category": "Powdered Spices",
+     "group": "staples"
+    },
+    {
+     "productId": "45569",
+     "name": "Patanjali Kachi Ghani Mustard Oil Bottle",
+     "brand": "Patanjali",
+     "size": "910 g",
+     "price": 23400,
+     "mrp": 26000,
+     "image": "https://cdn.dmart.in/images/products/DEC110000589xx21DEC26vvG910g_5_P.jpg",
+     "category": "Mustard Oil",
+     "group": "staples"
+    },
+    {
+     "productId": "1945573",
+     "name": "Conscious Food Schezwan Jowar Millet Noodles",
+     "brand": "Conscious Food",
+     "size": "207 g",
+     "price": 12000,
+     "mrp": 13000,
+     "image": "https://cdn.dmart.in/images/products/JUN120009298xx25JUN26vvG_5_P.jpg",
+     "category": "Instant Noodles",
+     "group": "packaged"
+    },
+    {
+     "productId": "14426",
+     "name": "Godrej Cinthol Original Soap",
+     "brand": "Cinthol",
+     "size": "4x150 g",
+     "price": 24300,
+     "mrp": 26000,
+     "image": "https://cdn.dmart.in/images/products/NOV140003245xx16NOV26vvG4x150g_5_P.jpg",
+     "category": "Bath Soaps & Bars",
+     "group": "personal"
+    }
+   ]
   }
  ]
 }
