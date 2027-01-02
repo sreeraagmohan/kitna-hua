@@ -8436,6 +8436,83 @@
      "group": "personal"
     }
    ]
+  },
+  {
+   "no": 98,
+   "date": "2027-01-02",
+   "store": "DMart Ready",
+   "location": "Mumbai (Andheri)",
+   "pricesAt": "2027-01-01T15:14:33.961Z",
+   "total": 97300,
+   "mrpTotal": 115500,
+   "items": [
+    {
+     "productId": "1674057",
+     "name": "Fresh Sweet Corn Pellets (Bhutta)",
+     "brand": "",
+     "size": "200 g",
+     "price": 3600,
+     "mrp": 4500,
+     "image": "https://cdn.dmart.in/images/products/DEC250000392xx17DEC24_5_P.jpg",
+     "category": "Fruits",
+     "group": "fresh"
+    },
+    {
+     "productId": "113020",
+     "name": "Britannia Cheese Cubes",
+     "brand": "Britannia",
+     "size": "200 g",
+     "price": 12000,
+     "mrp": 16000,
+     "image": "https://cdn.dmart.in/images/products/JUN130000391xx16JUN26vvG_5_P.jpg",
+     "category": "Cheese",
+     "group": "dairy"
+    },
+    {
+     "productId": "72188",
+     "name": "Daawat Rozana Mini Mogra Basmati Rice (Broken)",
+     "brand": "Daawat",
+     "size": "5 kg",
+     "price": 35600,
+     "mrp": 38500,
+     "image": "https://cdn.dmart.in/images/products/MAY110000746xx11MAY26vvG_5_P.jpg",
+     "category": "Basmati Rice",
+     "group": "staples"
+    },
+    {
+     "productId": "1737021",
+     "name": "Mother Dairy Cow Ghee Jar",
+     "brand": "Mother",
+     "size": "180 g",
+     "price": 15800,
+     "mrp": 20500,
+     "image": "https://cdn.dmart.in/images/products/APR110003321xx24APR25_5_P.jpg",
+     "category": "Cow Ghee",
+     "group": "staples"
+    },
+    {
+     "productId": "862008",
+     "name": "Kissan Tomato Ketchup - No Onion No Garlic",
+     "brand": "Kissan",
+     "size": "850 g",
+     "price": 10600,
+     "mrp": 13000,
+     "image": "https://cdn.dmart.in/images/products/DEC120004893xx18DEC26vvG850g_5_P.jpg",
+     "category": "Ketchup",
+     "group": "packaged"
+    },
+    {
+     "productId": "14246",
+     "name": "Nescafe Classic Coffee",
+     "brand": "Nescafe",
+     "size": "45 g",
+     "price": 19700,
+     "mrp": 23000,
+     "image": "https://cdn.dmart.in/images/products/NOV130000035xx4NOV26vvG_5_P.jpg",
+     "category": "Coffee",
+     "group": "drinks"
+    }
+   ]
   }
  ]
 }
